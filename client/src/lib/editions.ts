@@ -236,4 +236,103 @@ export const EDITIONS: EditionContent[] = [
     limitations:
       "Davis (1971) offers a sociological description of audience reception rather than a method for generating or validating empirical findings. His framework assumes a relatively unified audience assumption-ground (whereas modern management subfields are fragmented), selects retrospectively on famous theories, and—as Tihanyi (2020) later noted—can encourage superficial contrarianism if divorced from practical and empirical importance."
   },
+  {
+    slug: "w2-tuesday",
+    wk: 2,
+    day: "Tuesday",
+    seriesLabel: "The Editor's Desk",
+    title: "Publishing in AMJ, Part 1: Topic Choice",
+    paperShort: "Jason A. Colquitt & Gerard George (2011) • Academy of Management Journal • Research Note A02",
+    apaCitation:
+      "Colquitt, J. A., & George, G. (2011). From the editors. Publishing in AMJ, part 1: Topic choice. Academy of Management Journal, 54(3), 432–435. https://doi.org/10.5465/amj.2011.61965960",
+    pdfPath: "/theory-lab/W2_Tuesday_ED.pdf",
+    coreTakeaway:
+      "The seeds of many rejections are planted years before data collection through topic choice, the least revisable aspect of any manuscript. An effective topic must survive five tests (significance, novelty, curiosity, scope, and actionability) and pass the thirty-second mystery test so the reader cannot guess the ending from the title.",
+    sections: [
+      {
+        heading: "1 · Start Here",
+        body: [
+          "Last Tuesday we looked at the ten ways a paper is turned away at the door. This week we go back further, to a decision made long before the paper existed.",
+          "Colquitt and George open their editorial by describing their own desk. At that moment, sixty-four submissions are out with reviewers who will read carefully and thoughtfully. And then comes the sentence that should make every research scholar stop: ‘Their recommendations to the action editor will depend, in part, on a choice made years earlier: the topic of the study.’",
+          "Years earlier. Before the data. Before the method. Before a single word was written. ‘The seeds for many rejections are planted at the inception of a project, in the form of topics that, no matter how well executed, will not sufficiently appeal to AMJ’s reviewers and readers.’ Because topic choice is ‘one of the least revisable aspects of any submission,’ you can rewrite an introduction or re-run an analysis, but you cannot, two years in, change what the study is about.",
+          "Learning Outcomes: After reading this note, you should be able to (1) name the five things editors look for in a topic and test your own against them, (2) explain why a technically flawless study can be rejected on its topic alone, (3) recognize the three traps that make a topic feel safe and read as dull, and (4) use the mystery test on your own title before collecting data."
+        ]
+      },
+      {
+        heading: "2 · The Original Scholarship & Series Context",
+        body: [
+          "Publication Details: Academy of Management Journal, Vol. 54, Issue 3 (2011), pp. 432–435. Length: Four pages.",
+          "The Series It Belongs To: This is the opening installment of a seven-part ‘bumper-to-bumper’ editorial run in AMJ covering topic choice, research design, setting the hook, grounding hypotheses, crafting methods and results, discussion and implications, and qualitative research. Three appear in Series 1: Part 1 here, Part 3 in Week 3, and Part 6 in Week 9.",
+          "How to Read It: Four pages. Read it twice: once straight through, and once with your current project in your other hand, testing it against each of the five criteria in turn."
+        ]
+      },
+      {
+        heading: "3 · Detailed Explanation: The Five Criteria of Effective Topics",
+        body: [
+          "Significance (Is there a grand challenge behind this?): Borrowed from mathematician David Hilbert’s 1900 list of unsolved problems, ‘grand challenges’ give a study its raison d’être. Few management papers will eradicate global poverty, but any submission can tackle ‘large, unresolved problems in a particular literature or area of inquiry’ and show how it solves ‘a piece of a larger puzzle.’ Colquitt and George cite Ferlie and colleagues, who showed that professionalization, normally expected to spread healthcare innovations, instead created ‘nonspread.’",
+          "Novelty (Does this change the conversation?): Drawing on Anne Huff’s view of scholarship as a conversation, novelty asks whether a study adds momentum to existing voices or ‘causes heads to turn as the conversation darts in an entirely new direction,’ often via knowledge recombination across literatures. Borrowing from Ahuja and Lampert, the authors warn against three traps: the familiarity trap (favoring the familiar, reading as marginal extension), the maturity trap (preferring established literatures, reading as redundant), and the nearness trap (staying close to existing approaches, reading as overlapping). Careful and safe are not the same thing.",
+          "Curiosity (Can the reader guess the ending?): Novelty gets a reader to look; curiosity keeps them there. Colquitt and George combine Murray Davis’s assumption-challenging mechanism with Alvesson and Kärreman’s ‘mystery’ (empirical breakdowns that existing theory cannot explain away). Comparing good research to Agatha Christie’s And Then There Were None, they note that most submissions spoil the ending in the title (e.g., ‘The Effects of Leader Displays of Happiness on Team Performance’). By contrast, Van Kleef and colleagues asked whether teams perform better under leader happiness or anger via ‘searing sentiments’ or ‘cold calculations’—four plausible endings. Test: ‘If you cannot guess the ending, then the authors made an effective topic choice.’",
+          "Scope (Is the net wide enough?): Scope is ‘the degree to which the landscape involved in a topic is adequately sampled, in terms of relevant constructs, mechanisms, and perspectives.’ A narrow net cannot catch a grand challenge. Authors often slice data too thin to get multiple modest papers instead of one great one (unlike Seibert, Kraimer, and Liden, who measured all three theoretical perspectives on social capital simultaneously). Being too big is fixable in revision; being too small is fatal.",
+          "Actionability (Does it change anything anyone does?): Actionable topics explore ‘white spaces’ where scholarly vocabulary fails (such as twenty-dollar artificial knees or ultra-low-cost medical innovation) and, following McGahan and Vermeulen, illuminate variables within managers’ control.",
+          "The Practical Conclusion: Because topic choice cannot be fixed late in the game, Colquitt and George urge authors to ask ‘frank and critical colleagues’—not merely supportive ones—for feedback before committing."
+        ]
+      },
+      {
+        heading: "4 · Key Concepts",
+        body: [
+          "Grand challenge: A large unresolved problem in a literature or society that gives a study its reason for existing, scaling down to naming the larger puzzle your piece belongs to.",
+          "Knowledge recombination: Generating novelty by bridging two distinct literatures or disciplines rather than extending an insular conversation from within.",
+          "The three traps (familiarity, maturity, nearness): Three tendencies adapted from Ahuja and Lampert that make a topic feel prudent while rendering its contribution incremental or redundant.",
+          "Breakdown and mystery: Alvesson and Kärreman’s terms for empirical surprises that cannot be explained away by method or existing theory, offering an alternative to routine gap-spotting.",
+          "Scope: How comprehensively a study samples relevant constructs, mechanisms, and theoretical perspectives—distinct from mere sample size.",
+          "Actionability: Whether research offers practical insight into organizational realities, particularly regarding variables managers or actors can influence."
+        ]
+      },
+      {
+        heading: "5 · Theory Lab Interpretation: Two Questions & The Mystery Test",
+        body: [
+          "The Five Criteria Are Two Questions Wearing Five Hats: Read together, the five criteria collapse into two core questions. First, ‘Is this worth doing?’ (Significance and Scope: is there a real problem sampled widely enough?). Second, ‘Will anyone care?’ (Novelty, Curiosity, and Actionability: does it move the conversation, hold attention, and alter practice?). Like Kilduff’s editorial last week, this is fundamentally an audience paper.",
+          "Davis Is Doing More Work Here Than the Citation Admits: Colquitt and George cite Murray Davis (1971) once under curiosity, yet two of their five criteria are Davis restated in editorial language—Curiosity (challenging taken-for-granted assumptions) and Actionability (Davis’s second test, altering what practitioners do so the work avoids ‘so what?’). Note, however, the shift from description to prescription: instructing an entire field to be counter-intuitive risks what Laszlo Tihanyi later warned against—manufactured surprise.",
+          "The Mystery Test Is the Single Most Useful Tool Here: Write your title, hand it to a colleague in your area, and ask what you found. Failing this test sometimes reflects title framing rather than a bad topic: ‘The effects of X on Y’ gives the ending away, whereas framing a contest between two competing mechanisms creates genuine suspense.",
+          "Why This Matters Beyond AMJ: While Colquitt and George calibrate their examples for an elite journal, the stakes are even higher for doctoral scholars. A submitting author with a weak topic loses a paper; a PhD scholar with a weak thesis topic loses three years before the signal arrives."
+        ]
+      },
+      {
+        heading: "6 · Apply the Learning: The Thirty-Second Test & Five-Criteria Audit",
+        body: [
+          "The Thirty-Second Title Test: Write your current project’s title on a slip of paper, hand it to a peer in your subfield, and ask: ‘What do you think I found?’ If they can guess the outcome, either the question has only one plausible answer or your framing has spoiled the ending.",
+          "The Five-Criteria Audit (Answer in One Sentence Each): (1) Significance: What is the larger unresolved problem, and which piece of it am I taking? (2) Novelty: What is currently being said about this, and how does my study change what is said? (3) Curiosity: What will a reader believe before reading this that they will not believe afterwards? (4) Scope: How many mechanisms or perspectives could explain my outcome, and how many am I measuring? (5) Actionability: Who does something differently because of this, and what? Note: if your novelty answer is solely ‘nobody has studied this population before,’ you have Generalization alone; if your scope answer is ‘one of three,’ check whether you are slicing a dataset too thin.",
+          "The Hardest Instruction: Ask a frank and critical colleague—not a kind one—before you collect data, when topic choice can still be changed."
+        ]
+      },
+      {
+        heading: "7 · Further Reading & Series Continuation",
+        body: [
+          "Rest of the AMJ Editorial Series: Grant, A. M., & Pollock, T. G. (2011). Publishing in AMJ, part 3: Setting the hook. Academy of Management Journal, 54(5), 873–879 (Week 3, Tuesday); and Geletkanycz, M., & Tepper, B. J. (2012). Publishing in AMJ, part 6: Discussing the implications. Academy of Management Journal, 55(2), 256–260 (Week 9, Tuesday).",
+          "Foundational Sources Behind the Criteria: Davis, M. S. (1971) on the interesting (Week 1, Saturday); Alvesson, M., & Kärreman, D. (2007). Constructing mystery: Empirical matters in theory development. Academy of Management Review, 32(4), 1265–1281; Alvesson, M., & Sandberg, J. (2011) on problematization (Week 5, Saturday); Ahuja, G., & Lampert, C. M. (2001). Entrepreneurship in the large corporation. Strategic Management Journal, 22(6–7), 521–543; and McGahan, A. M. (2007). Academic research that matters to managers. Academy of Management Journal, 50(4), 748–753.",
+          "Model Empirical Example: Van Kleef, G. A., Homan, A. C., Beersma, B., van Knippenberg, D., van Knippenberg, B., & Damen, F. (2009). Searing sentiment or cold calculation? Academy of Management Journal, 52(3), 562–580.",
+          "Next in Series 1: B02 · The Theory Lab · Week 2, Saturday: Sutton and Staw (1995), What theory is not."
+        ]
+      }
+    ],
+    examples: [
+      {
+        type: "Documented",
+        label: "The Mystery Title Contrast (Van Kleef et al., 2009)",
+        text: "Unlike predictable titles such as ‘The Effects of Leader Displays of Happiness on Team Performance,’ Van Kleef et al. (2009) framed a contest between leader happiness versus anger operating through either affective ‘searing sentiments’ or cognitive ‘cold calculations’—creating four plausible endings that cannot be guessed in advance (Colquitt & George, 2011)."
+      },
+      {
+        type: "Illustrative",
+        label: "White Spaces in Frugal Innovation",
+        text: "Topics such as twenty-dollar artificial knees and ultra-low-cost medical devices occupy academic and competitive ‘white spaces’ where traditional capital-intensive R&D assumptions fail to explain value creation (Colquitt & George, 2011)."
+      },
+      {
+        type: "Contested",
+        label: "Tensions Between Significance, Novelty, and Managerial Control",
+        text: "Grand challenges are often mature, heavily studied problems, creating tension with the novelty criterion unless researchers find an unfashionable angle. Moreover, defining actionability around ‘variables within the control of managers’ assumes formal corporate hierarchies and fits poorly in informal, public, or resource-constrained social enterprise contexts."
+      }
+    ],
+    limitations:
+      "Colquitt and George (2011) select exclusively on successful articles published in elite outlets (such as AMJ and SMJ), which makes the five criteria appear more deterministic than they are in practice. Their calibration reflects AMJ’s 40-page multi-mechanism standard and corporate managerial assumptions; doctoral scholars and researchers targeting regional or specialist journals should apply the five diagnostic questions while calibrating the threshold to their specific outlet."
+  },
 ];
