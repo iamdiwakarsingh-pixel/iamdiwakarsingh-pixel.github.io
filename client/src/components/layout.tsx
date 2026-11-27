@@ -113,7 +113,7 @@ export function Footer() {
         <div>
           <h3 className="text-2xl font-serif font-bold text-accent mb-4">Dr. Diwakar Singh</h3>
           <p className="text-white/70 max-w-xs">
-            Blending academic rigor with spiritual wisdom for a sustainable future.
+            Advancing the Philosophy and Practice of Research.
           </p>
         </div>
         <div>
