@@ -395,8 +395,10 @@ export default function TheoryLab() {
     setTimeout(() => setCopiedId(null), 2000);
   };
 
-  const isTuesdayAvailable = (wk: number) => (wk <= 4 ? true : !!availablePdfs[`W${wk}_Tue`]);
-  const isSaturdayAvailable = (wk: number) => (wk <= 4 ? true : !!availablePdfs[`W${wk}_Sat`]);
+  const isTuesdayAvailable = (wk: number) =>
+  EDITIONS.some((e) => e.slug === `w${wk}-tuesday`) || !!availablePdfs[`W${wk}_Tue`];
+const isSaturdayAvailable = (wk: number) =>
+  EDITIONS.some((e) => e.slug === `w${wk}-saturday`) || !!availablePdfs[`W${wk}_Sat`];
 
   return (
     <Layout>
@@ -630,15 +632,13 @@ export default function TheoryLab() {
                         )}
 
                         {tueReady ? (
-                          <a
-                            href={`/theory-lab/W${w.wk}_Tuesday_ED.pdf`}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-xs font-medium text-amber-700 hover:underline inline-flex items-center gap-1"
-                          >
-                            Tuesday PDF <ExternalLink size={12} />
-                          </a>
-                        ) : (
+                       <Link
+                         href={`/theory-lab/w${w.wk}-tuesday?print=true`}
+                         className="text-xs font-medium text-amber-700 hover:underline inline-flex items-center gap-1"
+                       >
+                         Tuesday PDF <ExternalLink size={12} />
+                       </Link>
+                     ) : (
                           <span
                             className="text-xs font-medium text-muted-foreground/60 inline-flex items-center gap-1.5 cursor-not-allowed select-none"
                             title="Scheduled for upcoming release"
@@ -660,15 +660,13 @@ export default function TheoryLab() {
                         )}
 
                         {satReady ? (
-                          <a
-                            href={`/theory-lab/W${w.wk}_Saturday_TL.pdf`}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-xs font-medium text-primary hover:underline inline-flex items-center gap-1"
-                          >
-                            Saturday PDF <ExternalLink size={12} />
-                          </a>
-                        ) : (
+                       <Link
+                         href={`/theory-lab/w${w.wk}-saturday?print=true`}
+                         className="text-xs font-medium text-primary hover:underline inline-flex items-center gap-1"
+                       >
+                         Saturday PDF <ExternalLink size={12} />
+                       </Link>
+                     ) : (
                           <span
                             className="text-xs font-medium text-muted-foreground/60 inline-flex items-center gap-1.5 cursor-not-allowed select-none"
                             title="Scheduled for upcoming release"

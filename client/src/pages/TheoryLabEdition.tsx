@@ -1,7 +1,7 @@
 import { Layout } from "@/components/layout";
 import { EDITIONS } from "@/lib/editions";
-import { useRoute, Link } from "wouter";
-import { useState } from "react";
+import { useRoute, Link, useSearch } from "wouter";
+import { useState, useEffect } from "react";
 import {
   ArrowLeft,
   Download,
@@ -9,13 +9,25 @@ import {
   Check,
   AlertTriangle,
   BookOpen,
+  Printer,
 } from "lucide-react";
 
 export default function TheoryLabEdition() {
   const [, params] = useRoute("/theory-lab/:slug");
+  const searchString = useSearch();
   const [copied, setCopied] = useState(false);
 
   const edition = EDITIONS.find((e) => e.slug === params?.slug);
+
+  // Automatically open Save-as-PDF dialog if opened via ?print=true from syllabus
+  useEffect(() => {
+    if (edition && searchString.includes("print=true")) {
+      const timer = setTimeout(() => {
+        window.print();
+      }, 400);
+      return () => clearTimeout(timer);
+    }
+  }, [edition, searchString]);
 
   if (!edition) {
     return (
@@ -44,6 +56,10 @@ export default function TheoryLabEdition() {
     setTimeout(() => setCopied(false), 2000);
   };
 
+  const handlePrintPdf = () => {
+    window.print();
+  };
+
   const badgeColors: Record<string, string> = {
     Documented: "bg-emerald-50 text-emerald-800 border-emerald-200",
     Contested: "bg-amber-50 text-amber-800 border-amber-200",
@@ -52,9 +68,31 @@ export default function TheoryLabEdition() {
 
   return (
     <Layout>
+      {/* Print-only styling to hide website chrome and format cleanly as a PDF */}
+      <style>{`
+        @media print {
+          nav, header.site-header, footer, .no-print {
+            display: none !important;
+          }
+          body {
+            background: #ffffff !important;
+            color: #111827 !important;
+            font-size: 11pt !important;
+          }
+          article {
+            max-width: 100% !important;
+            padding: 0 !important;
+            margin: 0 !important;
+          }
+          section, figure, table, .avoid-break {
+            break-inside: avoid;
+          }
+        }
+      `}</style>
+
       <article className="py-12 px-4 sm:px-6 lg:px-8 max-w-3xl mx-auto">
-        {/* Top Navigation & PDF Action */}
-        <div className="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-border">
+        {/* Top Navigation & PDF Actions (Hidden in Print/PDF) */}
+        <div className="no-print flex flex-wrap items-center justify-between gap-3 pb-6 mb-8 border-b border-border">
           <Link
             href="/theory-lab"
             className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
@@ -62,14 +100,35 @@ export default function TheoryLabEdition() {
             <ArrowLeft size={15} /> Back to 24-Week Syllabus
           </Link>
 
-          <a
-            href={edition.pdfPath}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-[#e26d36] hover:bg-[#d05c26] text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-lg shadow-xs transition-colors"
-          >
-            <Download size={14} /> Download Slides &amp; PDF
-          </a>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <button
+              type="button"
+              onClick={handlePrintPdf}
+              className="inline-flex items-center gap-2 bg-[#e26d36] hover:bg-[#d05c26] text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-lg shadow-xs transition-colors"
+            >
+              <Printer size={14} /> Save Essay as PDF
+            </button>
+
+            {edition.pdfPath && (
+              <a
+                href={edition.pdfPath}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 bg-muted hover:bg-muted/80 text-foreground text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-border transition-colors"
+                title="Open companion slide deck PDF if uploaded"
+              >
+                <Download size={14} /> Slide Deck PDF
+              </a>
+            )}
+          </div>
+        </div>
+
+        {/* Print-only Academic Masthead */}
+        <div className="hidden print:flex justify-between items-center border-b-2 border-[#2E3A59] pb-3 mb-6 text-xs text-slate-600">
+          <span className="font-serif font-bold text-sm text-[#2E3A59]">
+            THE THEORY LAB • Series 1: Understanding Scholarly Contribution
+          </span>
+          <span>Dr. Diwakar Singh • EDII</span>
         </div>
 
         {/* Header Metadata */}
@@ -92,7 +151,7 @@ export default function TheoryLabEdition() {
         </header>
 
         {/* Core Takeaway Box */}
-        <div className="bg-amber-50/70 border-l-4 border-[#e26d36] p-5 rounded-r-xl mb-10">
+        <div className="avoid-break bg-amber-50/70 border-l-4 border-[#e26d36] p-5 rounded-r-xl mb-10">
           <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#e26d36] block mb-1">
             Core Architectural Insight
           </span>
@@ -120,7 +179,7 @@ export default function TheoryLabEdition() {
 
               {/* Optional Visual Diagram / Figure */}
               {sec.figure && (
-                <figure className="my-6 p-5 sm:p-6 bg-slate-900 text-slate-50 rounded-xl border border-slate-800 shadow-sm">
+                <figure className="avoid-break my-6 p-5 sm:p-6 bg-slate-900 text-slate-50 rounded-xl border border-slate-800 shadow-sm">
                   <figcaption className="text-[11px] font-mono font-bold uppercase tracking-wider text-amber-400 mb-3">
                     {sec.figure.caption}
                   </figcaption>
@@ -147,7 +206,7 @@ export default function TheoryLabEdition() {
 
               {/* Optional Structured Table */}
               {sec.table && (
-                <div className="my-6 overflow-x-auto rounded-xl border border-border shadow-2xs">
+                <div className="avoid-break my-6 overflow-x-auto rounded-xl border border-border shadow-2xs">
                   <table className="w-full text-left border-collapse text-xs sm:text-sm">
                     <thead>
                       <tr className="bg-muted/70 border-b border-border">
@@ -186,7 +245,7 @@ export default function TheoryLabEdition() {
           ))}
         </div>
 
-        {/* Typed Examples (Promise #2 & #3) */}
+        {/* Typed Examples */}
         <section className="mb-12 space-y-4">
           <h3 className="text-lg font-serif font-bold text-foreground border-b border-border pb-2">
             Scholar–Curator Evidence &amp; Tensions
@@ -195,7 +254,7 @@ export default function TheoryLabEdition() {
             {edition.examples.map((ex, i) => (
               <div
                 key={i}
-                className="p-4 sm:p-5 bg-card border border-border rounded-xl space-y-2"
+                className="avoid-break p-4 sm:p-5 bg-card border border-border rounded-xl space-y-2"
               >
                 <div className="flex items-center gap-2">
                   <span
@@ -217,8 +276,8 @@ export default function TheoryLabEdition() {
           </div>
         </section>
 
-        {/* Honest Limits (Promise #4) */}
-        <section className="p-5 bg-muted/40 border border-border rounded-xl mb-10 flex items-start gap-3">
+        {/* Honest Limits */}
+        <section className="avoid-break p-5 bg-muted/40 border border-border rounded-xl mb-10 flex items-start gap-3">
           <AlertTriangle className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
           <div>
             <h4 className="text-xs font-mono font-bold uppercase tracking-wider text-foreground mb-1">
@@ -231,7 +290,7 @@ export default function TheoryLabEdition() {
         </section>
 
         {/* Full APA 7 Citation & Copy */}
-        <section className="p-5 bg-card border border-border rounded-xl mb-10">
+        <section className="avoid-break p-5 bg-card border border-border rounded-xl mb-10">
           <div className="flex items-center justify-between gap-2 mb-2">
             <span className="inline-flex items-center gap-1.5 text-xs font-mono font-bold uppercase text-foreground">
               <BookOpen size={14} className="text-[#e26d36]" /> Reference (APA 7)
@@ -239,7 +298,7 @@ export default function TheoryLabEdition() {
             <button
               type="button"
               onClick={handleCopyApa}
-              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md border border-border bg-muted/40 hover:bg-muted text-xs font-medium text-foreground transition-colors"
+              className="no-print inline-flex items-center gap-1.5 px-3 py-1 rounded-md border border-border bg-muted/40 hover:bg-muted text-xs font-medium text-foreground transition-colors"
             >
               {copied ? (
                 <>
@@ -257,8 +316,8 @@ export default function TheoryLabEdition() {
           </p>
         </section>
 
-        {/* Bottom Footer CTA */}
-        <div className="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-border">
+        {/* Bottom Footer CTA (Hidden in Print/PDF) */}
+        <div className="no-print flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-border">
           <Link
             href="/theory-lab"
             className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-muted-foreground hover:text-foreground"
@@ -266,14 +325,13 @@ export default function TheoryLabEdition() {
             <ArrowLeft size={15} /> Return to Syllabus
           </Link>
 
-          <a
-            href={edition.pdfPath}
-            target="_blank"
-            rel="noopener noreferrer"
+          <button
+            type="button"
+            onClick={handlePrintPdf}
             className="inline-flex items-center gap-2 bg-[#e26d36] hover:bg-[#d05c26] text-white text-xs sm:text-sm font-medium px-5 py-2.5 rounded-lg shadow-xs transition-colors"
           >
-            <Download size={14} /> Download Companion PDF Deck
-          </a>
+            <Printer size={14} /> Save Essay as PDF
+          </button>
         </div>
       </article>
     </Layout>
