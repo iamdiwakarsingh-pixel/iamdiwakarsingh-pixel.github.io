@@ -488,7 +488,4 @@ export const EDITIONS: EditionContent[] = [
 
 ### Step 3: Commit & Push
 
-1. Save both **`client/src/pages/TheoryLabEdition.tsx`** and **`client/src/lib/editions.ts`** in **github.dev**.
-2. Click **Source Control** $\rightarrow$ type `Add structured tables and figures to editions and publish Note B02` $\rightarrow$ click **Commit & Push**.
-3. Wait ~60 seconds for the green checkmark in GitHub Actions, then visit `/theory-lab/w2-saturday` to see the dark callout diagram and structured comparison tables live.
 ];
