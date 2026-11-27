@@ -1,7 +1,6 @@
 import { Layout } from "@/components/layout";
 import { Link } from "wouter";
-import { ArrowRight, BookOpen, Download, Layers, ShieldCheck, Compass, Award } from "lucide-react";
-import { personalInfo } from "@/lib/data";
+import { ArrowRight, Download, Layers, ShieldCheck, Compass } from "lucide-react";
 
 const FOUR_CHALLENGES = [
   {
@@ -35,8 +34,7 @@ export default function Home() {
     <Layout>
       {/* 1. HERO SECTION */}
       <section className="relative overflow-hidden py-16 md:py-24 border-b border-border bg-gradient-to-b from-[#fcfbf9] to-background">
-        <div className="container mx-auto px-4 md:px-8 max-w-5xl text-center">
-          
+        <div className="container mx-auto px-4 md:px-8 max-w-4xl text-center">
           {/* Avatar / Portrait */}
           <div className="relative inline-block mb-8">
             <div className="w-36 h-36 md:w-44 md:h-44 rounded-full overflow-hidden border-4 border-white shadow-xl mx-auto ring-1 ring-border">
@@ -45,34 +43,44 @@ export default function Home() {
                 alt="Dr. Diwakar Singh"
                 className="w-full h-full object-cover"
                 onError={(e) => {
-                  // Fallback if image path differs
                   e.currentTarget.src = "https://iamdiwakarsingh-pixel.github.io/og-image.png";
                 }}
               />
             </div>
-            <span className="absolute bottom-1 right-2 bg-primary text-primary-foreground text-xs font-semibold px-2.5 py-0.5 rounded-full border-2 border-white">
-              IAF Veteran
-            </span>
           </div>
 
           <h1 className="text-4xl md:text-6xl font-serif font-bold text-foreground tracking-tight mb-4">
             Dr. Diwakar Singh
           </h1>
 
-          <p className="text-lg md:text-xl font-medium text-primary mb-3">
-            Assistant Professor, EDII Ahmedabad • Scholar–Curator of The Theory Lab
+          <p className="text-base md:text-lg font-mono font-medium text-primary mb-3">
+            Academic | Researcher | Scholar-Curator, The Theory Lab
           </p>
 
-          <p className="text-muted-foreground text-base md:text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-            Bridging 20 years of military leadership with doctoral scholarship in social enterprise, indigenous constructs (<em>Lokasaṃgraha</em>), and the intellectual architecture of knowledge creation.
+          <p className="text-xl md:text-2xl font-serif italic text-foreground/90 mb-8">
+            Advancing the philosophy and practice of research.
           </p>
+
+          {/* Narrative Positioning */}
+          <div className="space-y-4 text-muted-foreground text-base md:text-lg max-w-3xl mx-auto leading-relaxed mb-10 text-left sm:text-center">
+            <p>
+              My work lies at the intersection of research philosophy, theory building, entrepreneurship and organisational scholarship. I am particularly interested in how knowledge is constructed, how theories emerge from empirical inquiry, and how diverse intellectual traditions can enrich our understanding of organisations and society.
+            </p>
+            <p>
+              Drawing on two decades of service in the Indian Air Force, doctoral research in social enterprise, and experience in academic teaching and research, I seek to connect intellectual inquiry with the practice of knowledge creation.
+            </p>
+            <p>
+              Through The Theory Lab, I aim to foster deeper research thinking, strengthen theoretical reasoning and encourage researchers to move beyond methodological proficiency towards independent intellectual judgement.
+            </p>
+          </div>
 
           {/* Action CTAs */}
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <Link href="/theory-lab">
-              <a className="inline-flex items-center gap-2 bg-[#e26d36] hover:bg-[#d05c26] text-white px-6 py-3 rounded-lg font-medium shadow-md transition-all">
-                Explore The Theory Lab <ArrowRight size={18} />
-              </a>
+            <Link
+              href="/theory-lab"
+              className="inline-flex items-center gap-2 bg-[#e26d36] hover:bg-[#d05c26] text-white px-6 py-3 rounded-lg font-medium shadow-md transition-all"
+            >
+              Explore The Theory Lab <ArrowRight size={18} />
             </Link>
             <a
               href="/docs/Dr_Diwakar_Singh_CV.pdf"
@@ -82,7 +90,6 @@ export default function Home() {
               Download CV <Download size={18} />
             </a>
           </div>
-
         </div>
       </section>
 
@@ -101,10 +108,11 @@ export default function Home() {
                 Across five decades, journal editors and theorists return to the same four challenges. The Theory Lab synthesizes them into an integrated framework for understanding scholarly contribution.
               </p>
             </div>
-            <Link href="/theory-lab">
-              <a className="inline-flex items-center text-sm font-semibold text-[#e26d36] hover:underline shrink-0">
-                View 24-Week Syllabus & Decks →
-              </a>
+            <Link
+              href="/theory-lab"
+              className="inline-flex items-center text-sm font-semibold text-[#e26d36] hover:underline shrink-0"
+            >
+              View 24-Week Syllabus &amp; Essays →
             </Link>
           </div>
 
@@ -151,7 +159,6 @@ export default function Home() {
               "For several years I have engaged these questions with doctoral and UGC NET aspirants. If you follow my field interventions across Ladakh and social enterprises, this is the other half of the same inquiry: not just what practitioners build, but how we validate what we claim to know about it."
             </p>
           </div>
-
         </div>
       </section>
 
@@ -160,7 +167,7 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-8 max-w-5xl">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="text-3xl font-serif font-bold text-foreground mb-3">
-              Research & Academic Anchors
+              Research &amp; Academic Anchors
             </h2>
             <p className="text-muted-foreground text-sm">
               Grounded in qualitative rigor, paradox theory, and Indian knowledge systems.
@@ -188,7 +195,7 @@ export default function Home() {
 
             <div className="p-6 bg-card border border-border rounded-xl">
               <ShieldCheck className="text-primary mb-4" size={28} />
-              <h3 className="font-serif font-bold text-lg mb-2">Policy & Implementation</h3>
+              <h3 className="font-serif font-bold text-lg mb-2">Policy &amp; Implementation</h3>
               <p className="text-xs text-muted-foreground leading-relaxed mb-3">
                 Leading the SPIU for the RAMP Project in Ladakh and shaping entrepreneurship ecosystems across Himalayan higher education.
               </p>
