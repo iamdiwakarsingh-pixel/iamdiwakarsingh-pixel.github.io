@@ -102,12 +102,13 @@ export default function TheoryLabEdition() {
         </div>
 
         {/* Main Essay Sections */}
-        <div className="space-y-8 mb-12">
+        <div className="space-y-10 mb-12">
           {edition.sections.map((sec, idx) => (
             <section key={idx} className="space-y-4">
               <h2 className="text-xl sm:text-2xl font-serif font-bold text-foreground">
                 {sec.heading}
               </h2>
+
               {sec.body.map((paragraph, pIdx) => (
                 <p
                   key={pIdx}
@@ -116,6 +117,71 @@ export default function TheoryLabEdition() {
                   {paragraph}
                 </p>
               ))}
+
+              {/* Optional Visual Diagram / Figure */}
+              {sec.figure && (
+                <figure className="my-6 p-5 sm:p-6 bg-slate-900 text-slate-50 rounded-xl border border-slate-800 shadow-sm">
+                  <figcaption className="text-[11px] font-mono font-bold uppercase tracking-wider text-amber-400 mb-3">
+                    {sec.figure.caption}
+                  </figcaption>
+                  <div className="grid sm:grid-cols-3 gap-3 text-xs">
+                    {sec.figure.nodes.map((node, nIdx) => (
+                      <div
+                        key={nIdx}
+                        className="p-3.5 rounded-lg bg-slate-800/90 border border-slate-700 space-y-1"
+                      >
+                        <span className="text-[10px] font-mono uppercase text-amber-300 block">
+                          {node.tag}
+                        </span>
+                        <div className="font-serif font-bold text-sm text-white">
+                          {node.title}
+                        </div>
+                        <p className="text-slate-300 leading-relaxed">
+                          {node.detail}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </figure>
+              )}
+
+              {/* Optional Structured Table */}
+              {sec.table && (
+                <div className="my-6 overflow-x-auto rounded-xl border border-border shadow-2xs">
+                  <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                      <tr className="bg-muted/70 border-b border-border">
+                        {sec.table.headers.map((h, hIdx) => (
+                          <th
+                            key={hIdx}
+                            className="py-3 px-4 font-mono font-bold text-xs uppercase tracking-wider text-foreground"
+                          >
+                            {h}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-border bg-card">
+                      {sec.table.rows.map((row, rIdx) => (
+                        <tr key={rIdx} className="hover:bg-muted/30 transition-colors">
+                          {row.map((cell, cIdx) => (
+                            <td
+                              key={cIdx}
+                              className={`py-3 px-4 leading-relaxed ${
+                                cIdx === 0
+                                  ? "font-semibold text-foreground"
+                                  : "text-muted-foreground"
+                              }`}
+                            >
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
             </section>
           ))}
         </div>

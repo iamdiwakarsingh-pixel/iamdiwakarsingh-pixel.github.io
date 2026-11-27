@@ -5,7 +5,7 @@ export interface EditionExample {
 }
 
 export interface EditionContent {
-  slug: string; // e.g., "w1-tuesday"
+  slug: string;
   wk: number;
   day: "Tuesday" | "Saturday";
   seriesLabel: "The Editor's Desk" | "The Theory Lab";
@@ -17,6 +17,18 @@ export interface EditionContent {
   sections: {
     heading: string;
     body: string[];
+    figure?: {
+      caption: string;
+      nodes: {
+        tag: string;
+        title: string;
+        detail: string;
+      }[];
+    };
+    table?: {
+      headers: string[];
+      rows: string[][];
+    };
   }[];
   examples: EditionExample[];
   limitations: string;
@@ -335,4 +347,148 @@ export const EDITIONS: EditionContent[] = [
     limitations:
       "Colquitt and George (2011) select exclusively on successful articles published in elite outlets (such as AMJ and SMJ), which makes the five criteria appear more deterministic than they are in practice. Their calibration reflects AMJ’s 40-page multi-mechanism standard and corporate managerial assumptions; doctoral scholars and researchers targeting regional or specialist journals should apply the five diagnostic questions while calibrating the threshold to their specific outlet."
   },
+  {
+    slug: "w2-saturday",
+    wk: 2,
+    day: "Saturday",
+    seriesLabel: "The Theory Lab",
+    title: "What Theory Is Not",
+    paperShort: "Robert I. Sutton & Barry M. Staw (1995) • Administrative Science Quarterly • Research Note B02",
+    apaCitation:
+      "Sutton, R. I., & Staw, B. M. (1995). What theory is not. Administrative Science Quarterly, 40(3), 371–384. https://doi.org/10.2307/2393788",
+    pdfPath: "/theory-lab/W2_Saturday_TL.pdf",
+    coreTakeaway:
+      "References, data, variable lists, diagrams, and hypotheses are all ‘whats’—necessary components of a manuscript, but none of them is theory. Theory is the ‘why’: the causal logic written in connected sentences explaining why one phenomenon produces another and under what boundary conditions.",
+    sections: [
+      {
+        heading: "1 · Start Here",
+        body: [
+          "The review comes back. Among the comments is this one, or something close to it: ‘The theoretical contribution is underdeveloped.’ You read it three times. The study is sound. The logic holds. Not sure what is missing, you go back to the introduction and add: more citations, more construct definitions, a framework diagram, a cleaner list of hypotheses. You resubmit. The next round says the same thing.",
+          "This happened often enough that two seasoned editors—Robert Sutton and Barry Staw, both with editorial experience at Administrative Science Quarterly and Research in Organizational Behavior—sat down to erect five ‘Wrong Way’ signs: the five things researchers add when told their theory is weak, and why none of them is theory.",
+          "Learning Outcomes: After reading this note, you should be able to (1) name the five things that are not theory and spot them in your own introduction, (2) state what theory actually is in one sentence without using the word ‘framework,’ (3) understand why adding citations makes a weak-theory problem worse rather than better, and (4) recognize the structural double bind between theory breadth and empirical measurement."
+        ]
+      },
+      {
+        heading: "2 · The Original Scholarship & Forum Context",
+        body: [
+          "Publication Details: Administrative Science Quarterly, Vol. 40, Issue 3 (September 1995), pp. 371–384. Length: Fourteen pages (the first eight carry the five items; the last six examine structural pressures on journals). Type: ASQ Forum essay.",
+          "It Came With Replies: Printed as part of an ASQ Forum alongside immediate responses by Karl Weick (‘What theory is not, theorizing is,’ pp. 385–390, covered in Week 8 Saturday) and Paul DiMaggio (‘Comments on “What theory is not,”’ pp. 391–397, covered in Week 9 Saturday). Reading all three together shows how scholarly debate is conducted in print."
+        ]
+      },
+      {
+        heading: "3 · Detailed Explanation: The Five 'Wrong Way' Signs & The Double Bind",
+        body: [
+          "Why Write About What Theory Is Not? Quoting Merton on how ‘theory’ threatens to become meaningless through diverse usage, Sutton and Staw route around definitional conflict: while reviewers hold inconsistent tastes about what theory should be, there is strong consensus on what theory is not.",
+          "1. References Are Not Theory: Listing citations or dropping terms like ‘identity theory’ or ‘social comparison theory’ without explicating their causal logic makes a paper worse. Sutton and Staw confess they have both used ‘throw-away references’ to hide incomprehension. Contrast this with Weick citing Perrow (1986) inside a load-bearing causal sentence that readers can follow even without having read Perrow.",
+          "2. Data Are Not Theory: Observed patterns—beta weights, factor loadings, or consistent informant quotes—describe what happened; they do not explain why. Qualitative quotes get closer to underlying forces than mean scores, yet the theory is the abstract inference drawn from them (as in Barker’s inference that peer surveillance in self-managing teams constrains behavior more powerfully than a single boss).",
+          "3. Lists of Variables or Constructs Are Not Theory: Quoting Homans, well-defined constructs provide ‘a dictionary of a language that possesses no sentences.’ Listing demographics, antecedents, or causal orderings in structural equation models without verbal causal reasoning is not theory.",
+          "4. Diagrams Are Not Theory: Boxes and arrows delineate patterns, but an arrow asserting that A affects B cannot explain why, through what mechanism, or when the relationship is most and least likely to hold.",
+          "5. Hypotheses Are Not Theory: Hypotheses are bridges between logical arguments and empirical tests, not substitutes for the argument. Long lists of hypotheses used to ‘spread the risk’ of finding statistical significance contrast sharply with the compact founding assertions of real theories (such as ‘normal accidents’ or cognitive dissonance).",
+          "What Theory Actually Is & The Half Nobody Quotes: Strong theory burrows down into microprocesses, laterally into neighboring concepts, or upward into broader social phenomena through logically interconnected arguments. Yet the final six pages reveal a structural double bind: editors demand broad, creative theory while reviewers punish authors for unmeasured variables or unoperationalized mechanisms—pushing the field toward ‘dust-bowl empiricism’ unless journals relax rigid data-fit demands for genuinely interesting ideas."
+        ],
+        figure: {
+          caption: "Figure 1 · Sutton & Staw’s Three Directions of Strong Theory",
+          nodes: [
+            {
+              tag: "Direction 1 • Downward",
+              title: "Microprocesses",
+              detail: "Burrows deep into the underlying causal mechanisms explaining why A produces B."
+            },
+            {
+              tag: "Direction 2 • Lateral",
+              title: "Neighboring Concepts",
+              detail: "Connects across adjacent constructs to show boundaries and conceptual distinctiveness."
+            },
+            {
+              tag: "Direction 3 • Upward",
+              title: "Broader Social Phenomena",
+              detail: "Ties micro-mechanisms to larger institutional, cultural, or organizational structures."
+            }
+          ]
+        }
+      },
+      {
+        heading: "4 · Key Concepts",
+        body: [
+          "The five non-theories: References, data, lists of variables/constructs, diagrams, and hypotheses—each necessary in a manuscript, none constituting a theoretical argument on its own.",
+          "Causal logic: The written explanation in connected sentences of why one phenomenon leads to another and under what boundary conditions.",
+          "Throw-away references: Citations inserted to signal professional membership rather than perform argumentative work.",
+          "Dust-bowl empiricism: Collecting empirical findings without theoretical explanation—the field’s natural resting place without active theoretical discipline.",
+          "The double bind: The structural trap where broad theory is criticized for unmeasured variables and deep theory for unmeasured mechanisms, pressuring authors to shrink theory to fit their dataset."
+        ]
+      },
+      {
+        heading: "5 · Theory Lab Interpretation: Five 'Whats' and One 'Why'",
+        body: [
+          "All Five Failures Are the Same Failure: Every item on Sutton and Staw’s list is a ‘what’ (what others said, what happened, what variables exist, what connects to what, what we expect). Theory is the ‘why.’ A shopping list is not a recipe—it names every ingredient and says nothing about what happens to any of it.",
+          "Why Adding Things Makes It Worse: When told theory is ‘underdeveloped,’ authors instinctively add more citations, constructs, boxes, or hypotheses—worsening the ratio of ‘what’ to ‘why.’ The real fix is subtraction plus one new paragraph: cut two-thirds of the throw-away citations and write the three or four sentences explaining why you expect what you expect.",
+          "Where the Essay Is Weak: Because it erects ‘Wrong Way’ signs rather than drawing a map, reading it alone leaves authors without a constructive method (which Whetten supplies next week). Moreover, its causal emphasis fits narrative or interpretive traditions poorly (as DiMaggio argues in Week 9), and its five items can harden into a mechanical reviewer rubric when reviewers write ‘just a list of variables’ without specifying what explanation is missing."
+        ],
+        table: {
+          headers: ["Non-Theory Element", "What It Provides ('What')", "What Is Missing ('Why')"],
+          rows: [
+            ["1. References", "What prior scholars named or claimed", "Explication of the causal logic connecting those ideas to your claim"],
+            ["2. Data", "What patterns, beta weights, or quotes were observed", "The abstract causal inference explaining why those patterns occur"],
+            ["3. Variable Lists", "A dictionary of constructs and definitions", "Sentences showing how and why those concepts act upon one another"],
+            ["4. Diagrams", "Boxes and arrows showing directional order", "Verbal nuances and boundary conditions showing when arrows hold"],
+            ["5. Hypotheses", "Specific testable predictions", "The underlying mechanism justifying why each prediction follows"]
+          ]
+        }
+      },
+      {
+        heading: "6 · Apply the Learning: The Two-Colour Highlighter Test & Audit",
+        body: [
+          "The Highlighter Test: Print the introduction and theory section of your current draft with two highlighters. Mark in Colour A every sentence stating a ‘what’ (what others found, what you measured, what you predict). Mark in Colour B every sentence stating a ‘why’ (why this mechanism produces that outcome, why a boundary condition alters it). In most drafts, Colour B is a thin scatter among a sea of Colour A.",
+          "The One-Sentence Formula: Write at the top of your draft: ‘I argue that ______ happens because ______, and this matters most when ______.’ Three blanks: the claim, the mechanism, and the boundary condition."
+        ],
+        table: {
+          headers: ["Diagnostic Check", "What a Failure Looks Like"],
+          rows: [
+            ["1. Standalone Logic", "Readers must have read the cited papers to follow your argument (citations carrying the logic)"],
+            ["2. Mechanism Over Pattern", "‘Studies found X relates to Y, therefore we predict…’ without explaining why"],
+            ["3. Sentences Over Lists", "Constructs defined in isolation like a dictionary rather than interacting in sentences"],
+            ["4. Diagram Dependency", "Deleting the figure loses nothing (decoration), or the paper collapses (logic trapped in arrows)"],
+            ["5. Out-Loud Hypothesis Test", "You cannot state the causal reason for Hypothesis 4 in one clear sentence (risk-spreading)"]
+          ]
+        }
+      },
+      {
+        heading: "7 · Further Reading & Series Continuation",
+        body: [
+          "The Two Replies in the Same ASQ Forum: Weick, K. E. (1995). What theory is not, theorizing is. Administrative Science Quarterly, 40(3), 385–390 (Week 8, Saturday); and DiMaggio, P. J. (1995). Comments on ‘What theory is not.’ Administrative Science Quarterly, 40(3), 391–397 (Week 9, Saturday).",
+          "Companion on the Positive Side: Whetten, D. A. (1989). What constitutes a theoretical contribution? Academy of Management Review, 14(4), 490–495 (Week 3, Saturday).",
+          "Foundational Sources Cited: Merton, R. K. (1967). On theoretical sociology. Free Press; Weick, K. E. (1989). Theory construction as disciplined imagination. Academy of Management Review, 14(4), 516–531 (Week 4, Saturday); and Dubin, R. (1976). Theory building in applied areas.",
+          "Next in Series 1: A03 · The Editor’s Desk · Week 3, Tuesday: Grant and Pollock (2011) on setting the hook."
+        ]
+      }
+    ],
+    examples: [
+      {
+        type: "Documented",
+        label: "Barker’s Self-Managing Teams (Data vs. Theoretical Inference)",
+        text: "An informant’s quote—‘now the whole team is around me and the whole team is observing what I’m doing’—is qualitative data, not theory. The theory is Barker’s inference: because every member holds legitimate authority over peers, concertive surveillance by many coworkers constrains behavior more powerfully than a single supervisor (Sutton & Staw, 1995)."
+      },
+      {
+        type: "Illustrative",
+        label: "The Shopping List vs. The Recipe",
+        text: "Adding more citations, variable definitions, and boxes to a weak theory section is like expanding a grocery shopping list: it names every ingredient in the kitchen while saying nothing about heat, timing, or how the ingredients transform one another."
+      },
+      {
+        type: "Contested",
+        label: "Causal Explanation vs. Process & Narrative Theorizing",
+        text: "Sutton and Staw define strong theory primarily around verbal causal mechanisms. In the same ASQ Forum, Karl Weick (1995) countered that the essay judges finished products rather than the messy process of theorizing, while Paul DiMaggio (1995) questioned whether one causal standard fits narrative or interpretive traditions."
+      }
+    ],
+    limitations:
+      "Sutton and Staw (1995) deliberately erect ‘Wrong Way’ signs rather than providing a constructive method for building theory (supplied by Whetten, 1989, in Week 3). Their causal definition fits deductive variance models better than interpretive or narrative traditions (DiMaggio, 1995), and their advice to ‘relax empirical testing standards’ is aimed at journal editors rather than early-career authors navigating strict review panels."
+  },
+```[cite: 3]
+
+---
+
+### Step 3: Commit & Push
+
+1. Save both **`client/src/pages/TheoryLabEdition.tsx`** and **`client/src/lib/editions.ts`** in **github.dev**.
+2. Click **Source Control** $\rightarrow$ type `Add structured tables and figures to editions and publish Note B02` $\rightarrow$ click **Commit & Push**.
+3. Wait ~60 seconds for the green checkmark in GitHub Actions, then visit `/theory-lab/w2-saturday` to see the dark callout diagram and structured comparison tables live.
 ];
