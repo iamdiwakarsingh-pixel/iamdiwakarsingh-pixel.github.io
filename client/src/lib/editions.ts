@@ -482,10 +482,4 @@ export const EDITIONS: EditionContent[] = [
     limitations:
       "Sutton and Staw (1995) deliberately erect ‘Wrong Way’ signs rather than providing a constructive method for building theory (supplied by Whetten, 1989, in Week 3). Their causal definition fits deductive variance models better than interpretive or narrative traditions (DiMaggio, 1995), and their advice to ‘relax empirical testing standards’ is aimed at journal editors rather than early-career authors navigating strict review panels."
   },
-```[cite: 3]
-
----
-
-### Step 3: Commit & Push
-
 ];
