@@ -1,7 +1,7 @@
 import { Layout } from "@/components/layout";
 import { EDITIONS } from "@/lib/editions";
 import { Link } from "wouter";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import {
   ExternalLink,
   BookOpen,
@@ -344,61 +344,10 @@ export default function TheoryLab() {
   const [activeAct, setActiveAct] = useState(1);
   const [openRefs, setOpenRefs] = useState<Record<number, boolean>>({});
   const [copiedId, setCopiedId] = useState<string | null>(null);
-  const [availablePdfs, setAvailablePdfs] = useState<Record<string, boolean>>({});
-
-  useEffect(() => {
-    const checkFuturePdfs = async () => {
-      const results: Record<string, boolean> = {};
-      const checks: Promise<void>[] = [];
-
-      for (let wk = 5; wk <= 24; wk++) {
-        const tueKey = `W${wk}_Tue`;
-        const satKey = `W${wk}_Sat`;
-
-        checks.push(
-          fetch(`/theory-lab/W${wk}_Tuesday_ED.pdf`, { method: "HEAD" })
-            .then((res) => {
-              const contentType = res.headers.get("content-type") || "";
-              results[tueKey] = res.ok && contentType.includes("pdf");
-            })
-            .catch(() => {
-              results[tueKey] = false;
-            })
-        );
-
-        checks.push(
-          fetch(`/theory-lab/W${wk}_Saturday_TL.pdf`, { method: "HEAD" })
-            .then((res) => {
-              const contentType = res.headers.get("content-type") || "";
-              results[satKey] = res.ok && contentType.includes("pdf");
-            })
-            .catch(() => {
-              results[satKey] = false;
-            })
-        );
-      }
-
-      await Promise.all(checks);
-      setAvailablePdfs(results);
-    };
-
-    checkFuturePdfs();
-  }, []);
-
-  const toggleRefs = (wk: number) => {
-    setOpenRefs((prev) => ({ ...prev, [wk]: !prev[wk] }));
-  };
-
-  const handleCopy = (text: string, id: string) => {
-    navigator.clipboard.writeText(text);
-    setCopiedId(id);
-    setTimeout(() => setCopiedId(null), 2000);
-  };
-
   const isTuesdayAvailable = (wk: number) =>
-  EDITIONS.some((e) => e.slug === `w${wk}-tuesday`) || !!availablePdfs[`W${wk}_Tue`];
+  EDITIONS.some((e) => e.slug === `w${wk}-tuesday`);
 const isSaturdayAvailable = (wk: number) =>
-  EDITIONS.some((e) => e.slug === `w${wk}-saturday`) || !!availablePdfs[`W${wk}_Sat`];
+  EDITIONS.some((e) => e.slug === `w${wk}-saturday`);
 
   return (
     <Layout>

@@ -4,7 +4,6 @@ import { useRoute, Link, useSearch } from "wouter";
 import { useState, useEffect } from "react";
 import {
   ArrowLeft,
-  Download,
   Copy,
   Check,
   AlertTriangle,
@@ -37,7 +36,7 @@ export default function TheoryLabEdition() {
             Edition Coming Soon
           </h1>
           <p className="text-muted-foreground">
-            The web essay for this edition has not been published yet. Return to the master syllabus to view available weeks and slide decks.
+            The web essay for this edition has not been published yet. Return to the master syllabus to view available weeks.
           </p>
           <Link
             href="/theory-lab"
@@ -91,7 +90,7 @@ export default function TheoryLabEdition() {
       `}</style>
 
       <article className="py-12 px-4 sm:px-6 lg:px-8 max-w-3xl mx-auto">
-        {/* Top Navigation & PDF Actions (Hidden in Print/PDF) */}
+        {/* Top Navigation & PDF Action (Hidden in Print/PDF) */}
         <div className="no-print flex flex-wrap items-center justify-between gap-3 pb-6 mb-8 border-b border-border">
           <Link
             href="/theory-lab"
@@ -100,27 +99,13 @@ export default function TheoryLabEdition() {
             <ArrowLeft size={15} /> Back to 24-Week Syllabus
           </Link>
 
-          <div className="flex flex-wrap items-center gap-2.5">
-            <button
-              type="button"
-              onClick={handlePrintPdf}
-              className="inline-flex items-center gap-2 bg-[#e26d36] hover:bg-[#d05c26] text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-lg shadow-xs transition-colors"
-            >
-              <Printer size={14} /> Save Essay as PDF
-            </button>
-
-            {edition.pdfPath && (
-              <a
-                href={edition.pdfPath}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 bg-muted hover:bg-muted/80 text-foreground text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg border border-border transition-colors"
-                title="Open companion slide deck PDF if uploaded"
-              >
-                <Download size={14} /> Slide Deck PDF
-              </a>
-            )}
-          </div>
+          <button
+            type="button"
+            onClick={handlePrintPdf}
+            className="inline-flex items-center gap-2 bg-[#e26d36] hover:bg-[#d05c26] text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-lg shadow-xs transition-colors"
+          >
+            <Printer size={14} /> Save Essay as PDF
+          </button>
         </div>
 
         {/* Print-only Academic Masthead */}
