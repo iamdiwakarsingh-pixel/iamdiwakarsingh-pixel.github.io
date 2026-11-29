@@ -482,4 +482,158 @@ export const EDITIONS: EditionContent[] = [
     limitations:
       "Sutton and Staw (1995) deliberately erect ‘Wrong Way’ signs rather than providing a constructive method for building theory (supplied by Whetten, 1989, in Week 3). Their causal definition fits deductive variance models better than interpretive or narrative traditions (DiMaggio, 1995), and their advice to ‘relax empirical testing standards’ is aimed at journal editors rather than early-career authors navigating strict review panels."
   },
+  {
+    slug: "w3-tuesday",
+    wk: 3,
+    day: "Tuesday",
+    seriesLabel: "The Editor's Desk",
+    title: "Publishing in AMJ, Part 3: Setting the Hook",
+    paperShort: "Adam M. Grant & Timothy G. Pollock (2011) • Academy of Management Journal • Research Note A03",
+    apaCitation:
+      "Grant, A. M., & Pollock, T. G. (2011). From the editors. Publishing in AMJ, part 3: Setting the hook. Academy of Management Journal, 54(5), 873–879. https://doi.org/10.5465/amj.2011.4000",
+    pdfPath: "/theory-lab/W3_Tuesday_ED.pdf",
+    coreTakeaway:
+      "An introduction is an interpretive frame, not a summary—by the end of page three, reviewers have decided whether to look for reasons to revise or reasons to reject. Award-winning authors rewrite their opening pages an average of ten times, spending 24% of their total writing time on a section under 10% of the paper’s length.",
+    sections: [
+      {
+        heading: "1 · Start Here",
+        body: [
+          "Grant and Pollock open with a quiz: ‘If this were AMJ Jeopardy, the category would be “introductions,” and “ten” would be the answer. What’s the question?’ It turns out to answer two questions at once: (1) On average, how many times do winners of the AMJ Best Article Award rewrite the introductions to their work? (2) How many times did the editors rewrite their own introduction to this editorial? (Disclaimer: they were still not satisfied.)",
+          "Ten times. The scholars writing the best articles in the field rewrite their opening three pages ten times, and so did the two editors writing an editorial about rewriting.",
+          "This is not an essay about prose style—it is an empirical study of where the writing effort goes. Grant and Pollock surveyed 22 winners of the AMJ Best Article Award and 20 winners of the AMJ Outstanding Reviewer Award, asking both sides of the editorial desk what an introduction must accomplish. The headline number to put on your calendar: award-winning authors spend, on average, 24% of their total writing time on a section that represents less than 10% of the manuscript.",
+          "Learning Outcomes: After reading this note, you should be able to (1) name the three sets of questions an introduction must answer, (2) choose a deliberate hook rather than defaulting to ‘research on X has grown in recent years,’ (3) problematize a literature at the workable middle strength without being timid or rude, and (4) budget realistic revision cycles and writing time for your opening three pages."
+        ]
+      },
+      {
+        heading: "2 · The Original Scholarship & Evidence Base",
+        body: [
+          "Publication Details: Academy of Management Journal, Vol. 54, Issue 5 (October 2011), pp. 873–879. DOI: 10.5465/amj.2011.4000. Length: Seven pages. Type: From the Editors (Part 3 of the seven-part ‘Publishing in AMJ’ series; not peer-reviewed).",
+          "Why This Editorial Is Unusual: Most editorial advice reflects one editor’s accumulated impressions. Grant and Pollock used a two-sided survey design—questioning 22 Best Article Award winners on how they crafted their openings and 20 Outstanding Reviewer Award winners on what makes an introduction succeed or fail. Table 1 of the article catalogues 30 nominated introductions alongside the reviewers’ exact reasons for nominating them, serving as a ready-made reading list.",
+          "Access & How to Read It: Available behind the Academy of Management paywall via institutional library subscriptions. Read the first four pages carefully for the three-question architecture and survey findings, then study Table 1 slowly and pick two nominated papers in your own subfield as structural models."
+        ],
+        table: {
+          headers: ["Survey Metric (22 Award Authors & 20 Award Reviewers)", "Finding", "Editorial Implication"],
+          rows: [
+            ["Average Introduction Rewrites", "10 drafts (min 3; 45% wrote 10+)", "86% rewrote the introduction more than any other section"],
+            ["Share of Total Writing Time", "24% average (max 50%; >1/3 spent 30%+)", "2.4× disproportionate effort on <10% of paper length"],
+            ["Modal Target Length", "~3 double-spaced pages", "Long, rambling openings dilute framing power"],
+            ["When Authors Draft It", "59% middle · 23% start · 9% idea · 9% end", "Jot early notes, then hone after empirical results crystallize"],
+            ["Top Reviewer Pitfall #1", "Failing to motivate & problematize (60%)", "Missing why the topic matters and how knowledge advances"],
+            ["Top Reviewer Pitfall #2", "Lacking focus / roadmap paragraphs (45%)", "Cramming frameworks or listing section order wastes space"],
+            ["Top Reviewer Pitfall #3", "Overpromising vs. delivery (14%)", "Implausible claims trigger skepticism later in the paper"]
+          ]
+        }
+      },
+      {
+        heading: "3 · Detailed Explanation: Interpretive Frames, Three Questions & The Writing Process",
+        body: [
+          "Why the Opening Pages Carry So Much Weight: ‘We all know that articles are like dates: first impressions matter. Although it is typically the shortest section of an article, the introduction determines whether or not readers will continue reading.’ More critically, ‘the introduction provides the interpretive frame that shapes how reviewers read a manuscript during the review process.’ If reviewers are intrigued by the question and see how the study advances understanding, they look for reasons to recommend revision; if unexcited after page three, they look for reasons to reject.",
+          "Question 1 — Who Cares? (Planting in Pasteur’s Quadrant): Authors must show why the topic matters for both theory and practice, anchoring the work in Stokes’s (1997) ‘Pasteur’s quadrant’—research that pursues fundamental theoretical understanding and practical utility simultaneously—while incorporating Chip and Dan Heath’s six sticky qualities (simplicity, unexpectedness, concreteness, credibility, emotionality, and story). Across 25 Best Article introductions, Grant and Pollock found two archetypal hooks: (a) The Quote or Vignette (e.g., Ferrier, Smith, & Grimm opening with business headlines on Kellogg’s and Amoco), and (b) The Trend—either on Main Street (real-world workplace shifts, as in Elsbach & Kramer on creativity or Margolis & Walsh on social misery) or in the Ivory Tower (unresolved scholarly tensions or neglected streams, as in Barkema & Vermeulen on foreign direct investment).",
+          "Question 2 — What Do We Know, What Don’t We Know, and So What? (Establishing & Problematizing): Drawing on Locke and Golden-Biddle (1997), authors first establish the intertextual field—via synthesized coherence (bridging separate conversations), progressive coherence (advancing one ongoing stream), or noncoherence (resolving competing perspectives)—and then problematize it across three strengths: Incompleteness (claiming a gap; risks sounding timid or incremental), Inadequacy (showing existing lenses miss a vital perspective; the workable middle ground), or Incommensurability (claiming prior work is wrong; risks triggering backlash from reviewers who wrote that literature).",
+          "Question 3 — What Will We Learn? (Previewing the Contribution): Stating that a gap exists is never enough; authors must preview how the study changes scholarly understanding. Using Hollenbeck’s distinction, contributions operate through Consensus Shifting (challenging widely held assumptions) or Consensus Creation (clarifying or resolving debate). Table 1 highlights two bolder variants: Consensus Destruction (Schmidt, Hunter, & Pearlman overturning situational specificity) and Consensus Creation followed by Destruction (Staw, Bell, & Clausen uniting situational job-attitude theories only to overturn them with dispositional variance). As one Best Article winner summarized, the introduction must serve as a stand-alone ‘minisummary’ covering question, literature position, theoretical lens, empirical context, and contributions.",
+          "How Award Winners Actually Write It: Grant and Pollock identified three drafting styles: (1) Ruthless Rewriting—co-authors showing ‘little pity and great trust’ by rewriting each other’s prose from scratch until consensus emerges; (2) Iterative Enactment—following Weick’s dictum (‘How can I know what I think until I see what I say?’) to discover the core argument, especially vital in qualitative work where broad settings tempt authors into citing every conceivable theory; and (3) Following a Map—answering the three core questions in strict sequence. Many winners also noted that the introduction acts as an anchor of self-persuasion returned to whenever drafting bogs down."
+        ],
+        figure: {
+          caption: "Figure 1 · The Three-Question Architecture of a High-Impact Introduction",
+          nodes: [
+            {
+              tag: "1 · Who Cares? (Page 1)",
+              title: "Hook & Pasteur’s Quadrant",
+              detail: "Open with a provocative quote/vignette or a Main Street / Ivory Tower trend showing simultaneous theoretical and practical stakes."
+            },
+            {
+              tag: "2 · What Don’t We Know? (Page 2)",
+              title: "Establish & Problematize",
+              detail: "Map the scholarly conversation (synthesized, progressive, or noncoherence) and challenge it via inadequacy—neither timid nor hostile."
+            },
+            {
+              tag: "3 · What Will We Learn? (Page 3)",
+              title: "Contribution Minisummary",
+              detail: "Preview how the paper shifts, creates, or overturns consensus, briefly naming lens, empirical setting, and takeaway—without a roadmap paragraph."
+            }
+          ]
+        },
+        table: {
+          headers: ["Rhetorical Move", "Mechanism & Options", "Calibration Risk"],
+          rows: [
+            ["Hook Archetypes", "Provocative quote/vignette OR Main Street / Ivory Tower trend", "Defaulting to ‘Research on X has grown in recent years’"],
+            ["Establishing Coherence", "Synthesized (bridge two), Progressive (advance one), Noncoherence (resolve clash)", "Listing papers without naming which conversation you join"],
+            ["Problematizing: Incompleteness", "‘The literature has a gap; something is missing’", "Too tentative — reads as incremental or obvious"],
+            ["Problematizing: Inadequacy", "‘Prior lenses miss a crucial perspective needed to explain X’", "Workable middle — creates urgency without alienating reviewers"],
+            ["Problematizing: Incommensurability", "‘Existing research is fundamentally wrong’", "Too aggressive — triggers backlash from cited authors"],
+            ["Contribution Framing", "Consensus shifting, creation, destruction, or creation-then-destruction", "Stopping at ‘nobody has studied this’ without stating why it matters"]
+          ]
+        }
+      },
+      {
+        heading: "4 · Key Concepts",
+        body: [
+          "Interpretive frame: The cognitive lens installed by the first three pages that governs whether reviewers read the rest of the manuscript looking for reasons to revise or reasons to reject.",
+          "The hook: The opening move earning sustained attention—taking the form of either a provocative quote/vignette or a compelling trend in organizational practice (Main Street) or scholarship (Ivory Tower).",
+          "Pasteur’s quadrant: Donald Stokes’s classification for research that simultaneously advances fundamental scientific understanding and solves practical problems, avoiding a false trade-off between rigor and relevance.",
+          "Establishing the intertextual field: Positioning a manuscript within existing scholarship through synthesized coherence, progressive coherence, or noncoherence (Locke & Golden-Biddle, 1997).",
+          "Problematizing calibration (Incompleteness, Inadequacy, Incommensurability): Three escalating degrees of challenging prior literature; inadequacy is the optimal default because it motivates fresh inquiry without attacking reviewers’ own work.",
+          "Consensus shifting, creation, and destruction: Distinct ways of articulating theoretical value-added—by overturning shared assumptions, resolving theoretical conflict, or dismantling received wisdom.",
+          "Iterative enactment: Repeatedly drafting and rewriting the introduction to discover and crystallize what the paper truly argues, rather than waiting until thoughts are fully formed before writing."
+        ]
+      },
+      {
+        heading: "5 · Theory Lab Interpretation: Social Calibration & Time Allocation",
+        body: [
+          "The Real Finding Is a Calendar Rule: Strip away the taxonomies and Grant and Pollock deliver one hard, empirical benchmark: 24% of total writing time on less than 10% of the manuscript, rewritten 10 times. Most scholars allocate effort in proportion to page count—spending weeks on methods and tables while rushing the opening pages over a weekend. Award-winning authors invert that ratio by more than two to one. Put ‘three pages, ten drafts, one-quarter of writing time’ into your project schedule before drafting begins.",
+          "Problematizing Is a Social Skill, Not a Mechanical Formula: Imagine entering a room where a lively conversation is already underway. Saying ‘You haven’t mentioned X’ (incompleteness) is polite and forgettable—nothing changes. Saying ‘Everything you are saying is wrong’ (incommensurability) turns heads, but forces everyone in the room—two of whom will review your manuscript—into self-defense. Saying ‘What you are discussing overlooks a dynamic that changes how it works’ (inadequacy) keeps allies in the room while shifting the conversation. This is the exact editorial operationalization of Murray Davis’s (1971) narrow band between ‘that’s obvious’ and ‘that’s absurd.’",
+          "Connecting Tuesday to Saturday (Whetten, 1989): Tuesday tells you the opening three pages install the interpretive frame; Saturday’s paper by David Whetten specifies the four building blocks of theory (What, How, Why, and Who/Where/When). Together, they reveal why reviewers often find contributions murky: authors fail to state in the introduction which of Whetten’s blocks they are altering—adding a variable, changing a mechanism, or redrawing boundary conditions.",
+          "Why Read It Despite Its Limits: Saying ‘write a compelling introduction’ is useless advice. Saying ‘answer three specific questions in three pages, open with a quote or trend, problematize via inadequacy, cut the roadmap paragraph, and budget ten drafts’ turns craft into an executable plan."
+        ]
+      },
+      {
+        heading: "6 · Apply the Learning: The Three-Question Draft & Seven-Point Audit",
+        body: [
+          "Step 1 — The Three-Question Skeleton: Before drafting full paragraphs, write one crisp sentence answering each question on a separate sheet. Whichever sentence refuses to come cleanly marks the exact fault line where your introduction will fail: (1) Who cares? Why does this topic matter in theory and practice? (2) What do we know, what don’t we know, so what? Which conversation am I joining, what is missing, and why must it be addressed? (3) What will we learn? What will readers understand afterward that they did not before?",
+          "Step 2 — The Twenty-Minute Model Dissection: Pick two admired papers in your specific subfield, paste their introductions into a blank document, and highlight three elements: (a) the hook and its archetype (quote vs. trend), (b) the problematizing move and its strength, and (c) the single sentence stating the contribution. This calibrates directness and tone to your own discipline’s conventions.",
+          "Step 3 — Cut the Roadmap Paragraph: Reviewers singled out ‘This paper proceeds as follows…’ paragraphs as dead weight inside a three-page opening. Readers do not need a table of contents for a 40-page manuscript; they need a sharp statement of the puzzle and contribution."
+        ],
+        table: {
+          headers: ["Audit Check", "Diagnostic Question", "Pitfall It Prevents"],
+          rows: [
+            ["1. Opening Hook", "Does paragraph 1 open with a quote, vignette, or concrete trend?", "Bland defaults (‘Research on X has grown…’)"],
+            ["2. Conversation Fit", "Have I explicitly named which scholarly conversation(s) I am joining?", "Floating unanchored outside an intertextual field"],
+            ["3. Calibration Strength", "Am I problematizing via inadequacy rather than timidity or hostility?", "Incremental ‘gap-only’ claims or reviewer backlash"],
+            ["4. Explicit Payoff", "Did I state what we will learn—not merely what prior work omitted?", "The ‘gap without a reason’ flagged by reviewers"],
+            ["5. Three-Page Discipline", "Does the entire introduction stay within ~3 double-spaced pages?", "Long, rambling openings that lose reviewer focus"],
+            ["6. Zero Roadmap", "Have I deleted the ‘Section 2 reviews… Section 3 presents…’ paragraph?", "Wasting prime framing real estate on structure"],
+            ["7. Promise-Delivery Match", "Does the empirical study fully deliver everything the opening claims?", "Overpromising (cited by 14% of reviewers)"]
+          ]
+        }
+      },
+      {
+        heading: "7 · Further Reading & Series Continuation",
+        body: [
+          "The Method Behind Establishing & Problematizing: Locke, K., & Golden-Biddle, K. (1997). Constructing opportunities for contribution: Structuring intertextual coherence and ‘problematizing’ in organizational studies. Academy of Management Journal, 40(5), 1023–1062; and Alvesson, M., & Sandberg, J. (2011). Generating research questions through problematization. Academy of Management Review, 36(2), 247–271 (covered in Week 5, Saturday).",
+          "Conceptual Sources Borrowed by Grant & Pollock: Stokes, D. E. (1997). Pasteur’s quadrant: Basic science and technological innovation. Brookings Institution Press; and Heath, C., & Heath, D. (2007). Made to stick: Why some ideas survive and others die. Random House.",
+          "Model Introductions Nominated in Table 1: Margolis, J. D., & Walsh, J. P. (2003). Misery loves companies: Rethinking social initiatives by business. Administrative Science Quarterly, 48(2), 268–305 (a masterclass in the Main Street trend hook); and Barker, J. R. (1993). Tightening the iron cage: Concertive control in self-managing teams. Administrative Science Quarterly, 38(3), 408–437 (praised for grounding readers in an active narrative).",
+          "Series 1 Navigation: Previous — B02 · The Theory Lab · Week 2, Saturday: Sutton & Staw (1995), What theory is not. Next — B03 · The Theory Lab · Week 3, Saturday: Whetten (1989), What constitutes a theoretical contribution? Companion Series Installments — Colquitt & George (2011), Part 1: Topic choice (Week 2, Tuesday) and Geletkanycz & Tepper (2012), Part 6: Discussing the implications (Week 9, Tuesday). Carousel Deck: W3 Tuesday · The Editor’s Desk 03 (9 portrait cards)."
+        ]
+      }
+    ],
+    examples: [
+      {
+        type: "Documented",
+        label: "Consensus Creation Followed by Destruction (Staw, Bell, & Clausen, 1986)",
+        text: "Nominated by an Outstanding Reviewer in Table 1, Staw, Bell, and Clausen framed two competing schools of thought on job attitudes, revealed that both shared an implicit assumption that attitudes stem from external situational factors (creating a higher-order consensus), and then overturned that consensus by demonstrating dispositional stability across time (Grant & Pollock, 2011)."
+      },
+      {
+        type: "Illustrative",
+        label: "Entering an Ongoing Conversation at a Gathering",
+        text: "Problematizing works like joining an active discussion: saying ‘You forgot X’ (incompleteness) is polite and ignored; saying ‘You are all wrong’ (incommensurability) puts your reviewers on the defensive; saying ‘Your discussion misses a force that changes the outcome’ (inadequacy) shifts the room while keeping your audience engaged."
+      },
+      {
+        type: "Contested",
+        label: "Survivorship Bias & Genre Limits of the 24% Rule",
+        text: "Because Grant and Pollock surveyed only Best Article winners and top North American/European editorial board members, we do not know how many rejected papers also underwent ten rewrites—making the 24% time figure a strong correlation rather than a causal guarantee. Moreover, the three-page empirical opening norm must be adapted for conceptual papers, qualitative monographs, and non-Western academic conventions."
+      }
+    ],
+    limitations:
+      "Grant and Pollock (2011) sample exclusively on award-winning empirical articles and AMJ editorial board members, introducing survivorship bias and North American/European genre norms. The three-page empirical introduction template does not transfer mechanically to pure theory articles, review essays, or doctoral thesis chapters, and overly polished framing (‘articles are like dates’) can inadvertently mask thin empirical execution if authors fall into overpromising."
+  },
 ];
