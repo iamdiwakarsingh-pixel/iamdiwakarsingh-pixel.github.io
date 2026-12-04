@@ -636,4 +636,156 @@ export const EDITIONS: EditionContent[] = [
     limitations:
       "Grant and Pollock (2011) sample exclusively on award-winning empirical articles and AMJ editorial board members, introducing survivorship bias and North American/European genre norms. The three-page empirical introduction template does not transfer mechanically to pure theory articles, review essays, or doctoral thesis chapters, and overly polished framing (‘articles are like dates’) can inadvertently mask thin empirical execution if authors fall into overpromising."
   },
+  {
+    slug: "w3-saturday",
+    wk: 3,
+    day: "Saturday",
+    seriesLabel: "The Theory Lab",
+    title: "What Constitutes a Theoretical Contribution?",
+    paperShort: "David A. Whetten (1989) • Academy of Management Review • Research Note B03",
+    apaCitation:
+      "Whetten, D. A. (1989). What constitutes a theoretical contribution? Academy of Management Review, 14(4), 490–495. https://doi.org/10.5465/amr.1989.4308371",
+    pdfPath: "/theory-lab/W3_Saturday_TL.pdf",
+    coreTakeaway:
+      "‘What and How describe; only Why explains.’ A complete theoretical contribution balances comprehensiveness and parsimony across four building blocks—and when testing a model in a new cultural or institutional setting, it must improve the theoretical tool itself rather than merely reaffirming that it works or fails.",
+    sections: [
+      {
+        heading: "1 · Start Here",
+        body: [
+          "Last Saturday, Sutton and Staw told us five things that are not theory. Useful, and incomplete. A list of what a thing is not leaves you knowing what to avoid and not what to build.",
+          "This Saturday supplies the other half, written six years earlier by an incoming editor with the same problem and a different temperament. David Whetten had just taken over the Academy of Management Review and found he could not explain to authors what he wanted—not because he did not know, but because existing treatises on theory building used technical jargon that obfuscated rather than clarified feedback in editorial letters.",
+          "So he wrote six pages offering four plain words. He was modest about what they were—calling the essay a ‘rudimentary effort’ and a ‘personal reflection’ rather than ‘official AMR dogma or ironclad rules.’ Thirty-seven years later, it is one of the most cited papers in management, and those four words are taught in doctoral programmes on every continent.",
+          "Learning Outcomes: After reading this note, you should be able to (1) name the four building blocks of a theory and state which one does the explaining, (2) explain why adding a variable is almost never a contribution on its own, (3) articulate why showing that a Western theory works—or fails—in India is not by itself a theoretical contribution and what makes it one, and (4) run Whetten’s seven reviewer questions on your own manuscript."
+        ]
+      },
+      {
+        heading: "2 · The Original Scholarship & Forum Context",
+        body: [
+          "Publication Details: Academy of Management Review, Vol. 14, Issue 4 (October 1989), pp. 490–495. Length: Six pages. Type: Editor’s reflective essay. Author’s role at the time: Editor of AMR (Brigham Young University).",
+          "The Forum It Belongs To: The October 1989 issue of AMR carried a landmark special forum on theory building edited by Andrew Van de Ven (pp. 486–594). Samuel Bacharach’s formal evaluation framework appeared immediately after Whetten (pp. 496–515, Week 6 Saturday), and Karl Weick’s ‘Theory construction as disciplined imagination’ appeared in the same issue (pp. 516–531, Week 4 Saturday). Sutton and Staw point readers back to this forum on the opening page of their 1995 essay.",
+          "How to Read It: Six pages, crisp and conversational. Read it once with a highlighter for the four building blocks, and a second time with your own current manuscript beside the seven reviewer questions on page 494."
+        ]
+      },
+      {
+        heading: "3 · Detailed Explanation: The Four Building Blocks & What Counts as a Contribution",
+        body: [
+          "The Sentence the Whole Paper Rests On: ‘What and How describe; only Why explains.’ Data—whether qualitative or quantitative—characterize patterns; boxes and arrows map relationships; theory supplies the underlying explanation for why those patterns occur.",
+          "1. What (Which factors belong?): The variables, constructs, or concepts that logically belong in the explanation. Two virtues compete here: comprehensiveness (are all relevant factors included?) and parsimony (should factors be deleted because they add little?). Whetten advises erring toward inclusion early—since it is easier to delete unnecessary elements than justify additions—while warning against throwing in the ‘kitchen sink.’",
+          "2. How (How are those factors related?): Using ‘arrows’ to connect ‘boxes’ adds order and typically introduces causality. Crucially, Whetten protects theorists from premature empirical objections: ‘Although the researcher may be unable to adequately test these links, restrictions in methods do not invalidate the inherent causal nature of theory.’ Together, What and How constitute the domain or subject of the theory.",
+          "3. Why (Why should anyone believe this?): The underlying psychological, economic, or social dynamics that justify the selection of factors and causal arrows—‘the theoretical glue that welds the model together.’ During theory development, logic replaces data as the basis for evaluation. As Whetten puts it: ‘If all links have been empirically verified, the model is ready for the classroom and is of little value in the laboratory.’",
+          "4. Who, Where, When (Under what conditions does this hold?): The temporal and contextual factors setting the boundaries of generalizability—the range of the theory. Theorists often neglect these limits because they study phenomena in familiar surroundings at one point in time. While boundaries are often discovered through subsequent testing, inductive researchers bear a special duty to discuss contextual limits upfront because inductive meaning is derived from context.",
+          "Propositions vs. Hypotheses & Field Degeneration: Whetten distinguishes propositions (relating concepts) from hypotheses (requiring empirical measures), warning authors never to use numbered propositions to summarize past literature—they must be logical deductions from your argument. He also offers a sharp diagnosis of academic debates: when a field loses sight of why it started an investigative journey, discourse degenerates into ‘heated methodological debates over how fast we are traveling.’",
+          "What Counts as a Contribution Across the Four Blocks: Most scholars improve existing theories rather than inventing new ones from scratch. Changing the What alone rarely satisfies reviewers—quoting Poincaré, ‘a pile of stones is not a house’—unless a new variable reorganizes the causal map (such as adding growth-need strength to job design theory). Changing the Why is the richest and hardest route, typically achieved by importing metaphors or perspectives from other disciplines that overturn unrealistic assumptions. Changing Who, Where, When contains a dual trap: neither showing that a Western model fails in a new setting (e.g., a military sample) nor showing that it works as expected is a contribution on its own. Theorists must identify a prior theoretical reason to expect otherwise and revise the What and How so that ‘new applications improve the tool, not merely reaffirm its utility.’ Finally, strong critiques must target multiple elements, marshal logical, empirical, or epistemological evidence, and propose concrete remedies."
+        ],
+        figure: {
+          caption: "Figure 1 · Whetten’s Four Building Blocks: Domain, Theoretical Glue & Boundary Range",
+          nodes: [
+            {
+              tag: "Block 1 & 2 • Domain (Describes)",
+              title: "What (Factors) + How (Arrows)",
+              detail: "Selects constructs balancing comprehensiveness and parsimony, then connects them with directional causal arrows."
+            },
+            {
+              tag: "Block 3 • Explanation (Explains)",
+              title: "Why: The Theoretical Glue",
+              detail: "Supplies the psychological, economic, or social dynamics justifying why the boxes and arrows hold—evaluated by logic, not full verification."
+            },
+            {
+              tag: "Block 4 • Range (Delimits)",
+              title: "Who, Where, When (Boundaries)",
+              detail: "Sets temporal and contextual limits of generalizability; crossing boundaries counts only when anomalies improve the theory itself."
+            }
+          ]
+        },
+        table: {
+          headers: ["Reviewer Question (Frequency Order)", "Core Diagnostic Test", "Editorial Consequence"],
+          rows: [
+            ["1. What’s new?", "Does the paper make a significant value-added contribution that alters extant views?", "Degree of conceptual change matters more than sheer breadth (scope)"],
+            ["2. So what?", "Will the paper change the practice of organizational science in this area?", "Links to future research must be concrete and actionable"],
+            ["3. Why so?", "Are the underlying logic, explicit assumptions, and evidence compelling?", "Failure here is fatal—logic replaces data in theory building"],
+            ["4. Well done?", "Does it reflect seasoned thinking across multiple theoretical elements?", "Avoids superficial single-variable tweaks or straw-man critiques"],
+            ["5. Done well?", "Is the manuscript well written, coherent, and enjoyable to read?", "Long enough to cover the subject, short enough to stay engaging"],
+            ["6. Why now?", "Is the topic of contemporary relevance to organizational scholars?", "Papers perceived as antiquated or disconnected receive low marks"],
+            ["7. Who cares?", "What proportion of the journal’s broad readership will care about this topic?", "Narrow-appeal topics are held to a higher bar on Questions 1 & 2"]
+          ]
+        }
+      },
+      {
+        heading: "4 · Key Concepts",
+        body: [
+          "What (Factors): The constructs or variables included in an explanation, governed by the permanent tension between comprehensiveness and parsimony.",
+          "How (Relationships): The directional patterns and causal links connecting constructs—forming, alongside What, the descriptive domain of a theory.",
+          "Why (Theoretical glue): The underlying generative logic and assumptions explaining why factors are selected and why causal links operate; the sole element that explains rather than describes.",
+          "Who, Where, When (Boundary conditions / Range): The contextual, population, and temporal limits within which a theory’s predictions hold.",
+          "Propositions vs. hypotheses: Propositions state deduced relationships among abstract concepts; hypotheses state testable relationships among operationalized measures.",
+          "The theoretical feedback loop: Whetten’s rule that testing a theory in a new setting must teach us something new about the theory itself—improving the tool rather than merely reaffirming or falsifying it in isolation.",
+          "Scope vs. degree: Scope refers to how much of a field a contribution touches; degree refers to how radically it alters existing thinking. Degree carries greater weight in editorial decisions."
+        ]
+      },
+      {
+        heading: "5 · Theory Lab Interpretation: Poincaré’s House & Research From India",
+        body: [
+          "Poincaré Gives Us the Building: Whetten hands us Henri Poincaré’s image of stones and a house—let us carry it all the way through the four blocks. What is the stone: carefully selected materials, not a random heap. How is the architectural blueprint: which beam rests on which wall. Why is the structural engineering: the invisible load-bearing physics keeping the roof from collapsing. Who, Where, When is the soil survey: whether the house stands on bedrock, sand, or a seismic fault line. A paper with only What is a pile of stones; a paper with What and How is an impressive drawing; only when Why and boundary conditions are built in do you have a habitable structure.",
+          "Six Words on Every Doctoral Syllabus: ‘What and How describe; only Why explains.’ Those six words unite Week 2 and Week 3 of this series. Sutton and Staw’s five non-theories (references, data, variable lists, diagrams, hypotheses) are all failures to supply the Why. Sutton and Staw name the symptom; Whetten names the missing organ.",
+          "The Passage That Matters Most for Management Research in India: Whetten’s rules on Who, Where, and When are both an opening and a trap for scholars working outside North America and Western Europe. Showing that a Western theory works in an Indian firm sample is replication (‘quantitative expansion’). Showing that it fails in an Indian sample is merely an unexplained anomaly. A theoretical contribution emerges only when you identify a prior structural or cultural reason to expect the mechanism to operate differently—and then revise the What and How accordingly. When arguing that Lokasamgraha belongs in social entrepreneurship theory, the claim earns its place under Whetten’s standard only if it changes how the field explains mission-driven enterprise generally, rather than adding a culturally local item to a list of motivations.",
+          "Where Whetten Is Weak: First, Whetten explicitly calls the essay a ‘personal reflection’ and warns against treating it as ‘ironclad rules,’ yet doctoral vivas worldwide often apply the four blocks as a rigid checklist. Second, boxes and arrows fit deductive variance models cleanly but fit longitudinal process theories poorly (a gap Ann Langley addresses in Week 18). Third, calling cross-contextual questions ‘nagging questions’ reveals the 1989 assumption that context was an external irritant rather than intrinsic to theory. Finally, the seven reviewer questions are ranked by frequency rather than severity—failing Question 3 (‘Why so?’) is fatal, whereas failing Question 5 (‘Done well?’) is fixable in revision."
+        ],
+        table: {
+          headers: ["Poincaré Architectural Layer", "Whetten Block", "What a Paper Looks Like When It Stops Here"],
+          rows: [
+            ["Pile of Stones", "What only", "A list of constructs, variables, or literature themes with no relational structure"],
+            ["Architectural Drawing", "What + How", "Neat boxes and directional arrows that describe patterns without explaining why they hold"],
+            ["Engineered Building", "What + How + Why", "Causal logic welds the constructs together so readers understand the underlying mechanism"],
+            ["Site-Tested Structure", "All Four (+ Who/Where/When)", "Explicit boundary conditions show where the mechanism holds, breaks, or transforms"]
+          ]
+        }
+      },
+      {
+        heading: "6 · Apply the Learning: The Four-Block Audit & Two Diagnostic Tests",
+        body: [
+          "The Four-Block Out-Loud Test: Put your notes aside and answer Whetten’s four questions in one crisp sentence each: (1) What factors belong in my explanation, and why is every one necessary? (2) How are they connected, and in what causal direction? (3) Why does this relationship operate—what is the theoretical glue? (4) Who, Where, and When—under what exact boundary conditions does this hold or break? Next, name in a single word which block your contribution actually alters.",
+          "The Poincaré Test (Variable Additions): Look at every new variable or moderator you propose. Are you adding another stone to the pile, or are you reorganizing the causal map so existing relationships take on new meaning?",
+          "The Feedback-Loop Test (New Settings & Contexts): If your paper studies an under-researched geography, industry, or population, ask: ‘What did I learn about the theory itself?’ If the honest answer is ‘that it also works here’ or ‘that it doesn’t work here,’ return to the setting’s institutional or cultural logic to explain why and revise the model.",
+          "The Seven-Question Pre-Submission Pass: Read your manuscript once for each question—What’s new? So what? Why so? Well done? Done well? Why now? Who cares?—paying special vigilance to ‘Why so?’ (Whetten’s Why) and ‘So what?’ (Davis’s practical significance test from Week 1)."
+        ],
+        table: {
+          headers: ["Common Pushback", "Whetten’s Grounded Response"],
+          rows: [
+            ["‘Isn’t this framework just boxes and arrows?’", "No—boxes and arrows are What and How, which only describe; Whetten explicitly argues they are insufficient without Why."],
+            ["‘I cannot empirically test every link in my model.’", "You do not have to: if every link is already verified, ‘the model is ready for the classroom and is of little value in the laboratory.’"],
+            ["‘My contribution is testing a theory in a new context.’", "Context alone is quantitative expansion; state why the setting’s features should alter the mechanism and show how the model changes."]
+          ]
+        }
+      },
+      {
+        heading: "7 · Further Reading & Series Continuation",
+        body: [
+          "Printed in the Same October 1989 AMR Forum: Weick, K. E. (1989). Theory construction as disciplined imagination. Academy of Management Review, 14(4), 516–531 (Week 4, Saturday—the mental process of theorizing alongside Whetten’s anatomy of the product); and Bacharach, S. B. (1989). Organizational theories: Some criteria for evaluation. Academy of Management Review, 14(4), 496–515 (Week 6, Saturday—formalizing falsifiability and utility across constructs, variables, and relationships).",
+          "The Companion Negative List: Sutton, R. I., & Staw, B. M. (1995). What theory is not. Administrative Science Quarterly, 40(3), 371–384 (Week 2, Saturday).",
+          "Whetten’s Methodological Source & Cross-Cultural Exemplar: Dubin, R. (1978). Theory building (rev. ed.). Free Press; and Maruyama, M. (1984). Alternative concepts of management: Insights from Asia and Africa. Asia Pacific Journal of Management, 1(2), 100–111.",
+          "Later Evolution of the Debate: Corley, K. G., & Gioia, D. A. (2011). Building theory about theory building: What constitutes a theoretical contribution? Academy of Management Review, 36(1), 12–32 (Week 12, Saturday).",
+          "Series 1 Navigation: Previous — A03 · The Editor’s Desk · Week 3, Tuesday: Grant & Pollock (2011), Setting the hook. Next — A04 · The Editor’s Desk · Week 4, Tuesday: Barney (2018), Positioning a theory paper. Then — B04 · The Theory Lab · Week 4, Saturday: Weick (1989), Theory construction as disciplined imagination. Carousel Deck: W3 Saturday · The Theory Lab 03 (9 portrait cards)."
+        ]
+      }
+    ],
+    examples: [
+      {
+        type: "Documented",
+        label: "Growth-Need Strength in Job Design Theory (Reorganizing the Causal Map)",
+        text: "Whetten (1989) illustrates a genuine What-level contribution with the introduction of growth-need strength into job design theory: adding that single moderator did not merely lengthen a list of variables—it reorganized the causal map by explaining why enriched jobs motivate some employees while overwhelming others."
+      },
+      {
+        type: "Illustrative",
+        label: "Replicating vs. Revising Theory in Indian Enterprises",
+        text: "Testing a Western contracting model on 400 Indian firms and finding it holds is replication; finding it fails is an unexplained anomaly. Demonstrating that enduring community obligation alters how trust substitutes for formal contracts—and revising the model’s mechanisms accordingly—turns a regional sample into a theoretical contribution."
+      },
+      {
+        type: "Contested",
+        label: "Variance Boxes-and-Arrows vs. Longitudinal Process Theory",
+        text: "While Whetten’s What, How, Why, and Who/Where/When vocabulary dominates variance-based theorizing, process scholars (such as Ann Langley, 1999) note that temporal emergence, recursive feedback loops, and narrative becoming do not decompose cleanly into static boxes and causal arrows."
+      }
+    ],
+    limitations:
+      "Whetten (1989) explicitly framed his six-page essay as an editor’s personal reflection rather than ironclad dogma, yet it is frequently applied as a rigid checklist. Its box-and-arrow architecture fits deductive variance theories far better than longitudinal process or interpretive scholarship, treats context (‘Who, Where, When’) largely as an external boundary discovered post hoc, and ranks the seven reviewer questions by frequency rather than fatal severity."
+  },
 ];
