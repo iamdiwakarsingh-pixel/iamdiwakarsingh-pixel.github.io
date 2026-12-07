@@ -788,4 +788,155 @@ export const EDITIONS: EditionContent[] = [
     limitations:
       "Whetten (1989) explicitly framed his six-page essay as an editor’s personal reflection rather than ironclad dogma, yet it is frequently applied as a rigid checklist. Its box-and-arrow architecture fits deductive variance theories far better than longitudinal process or interpretive scholarship, treats context (‘Who, Where, When’) largely as an external boundary discovered post hoc, and ranks the seven reviewer questions by frequency rather than fatal severity."
   },
+  {
+    slug: "w4-tuesday",
+    wk: 4,
+    day: "Tuesday",
+    seriesLabel: "The Editor's Desk",
+    title: "Positioning a Theory Paper for Publication",
+    paperShort: "Jay B. Barney (2018) • Academy of Management Review • Research Note A04",
+    apaCitation:
+      "Barney, J. B. (2018). Editor’s comments: Positioning a theory paper for publication. Academy of Management Review, 43(3), 345–348. https://doi.org/10.5465/amr.2018.0170",
+    pdfPath: "/theory-lab/W4_Tuesday_ED.pdf",
+    coreTakeaway:
+      "A theory paper’s introduction should compress into 1.5 manuscript pages across three disciplined paragraphs: (1) distill the scholarly conversation, (2) pivot with ‘However’ to an unresolved issue whose importance goes beyond ‘nobody has studied this,’ and (3) state a single declarative research question and preview the conclusion—after cutting 20% twice.",
+    sections: [
+      {
+        heading: "1 · Start Here",
+        body: [
+          "Last Tuesday, Grant and Pollock told us that award-winning authors rewrite their introductions ten times and spend a quarter of their writing time on three pages. True, well evidenced, and not quite enough. It tells you how much effort to spend. It does not tell you what to type.",
+          "This week’s paper does. Jay Barney, then editor of the Academy of Management Review, had been giving a talk on this subject to audiences around the world. In 2018 he wrote it down, producing the most unusually specific piece of advice in this entire series—not abstract principles or criteria, but an exact architecture for three paragraphs, down to the recommended first word of the second one.",
+          "He knows how formulaic that sounds, and addresses it immediately: ‘This approach is not an algorithm for writing an introduction; its application still takes creativity, a commitment to clarity, and enormous work.’ Better still, he makes his advice falsifiable by applying the exact three-paragraph framework to write the introduction of his own editorial—inviting readers to inspect his working.",
+          "Learning Outcomes: After reading this note, you should be able to (1) write the opening sentence of a theory paper purposefully rather than by habit, (2) explain why ‘nobody has studied this before’ is never a valid justification for a paper to exist, (3) structure three paragraphs that make a contribution visible in ninety seconds, and (4) calibrate introduction length and editing cuts to your target journal’s genre."
+        ]
+      },
+      {
+        heading: "2 · The Original Scholarship & Author Context",
+        body: [
+          "Publication Details: Academy of Management Review, Vol. 43, Issue 3 (July 2018), pp. 345–348. DOI: 10.5465/amr.2018.0170. Length: Four pages. Type: Editor’s comments (not peer reviewed).",
+          "Who Is Writing: Context matters for how to read this advice. Barney authored the landmark 1991 paper establishing the resource-based view of the firm—one of the most cited works in management history. He is not a writing coach offering generic style tips; he is a theorist who built a foundational paradigm and then spent years as AMR editor watching hundreds of authors struggle to make their contributions legible.",
+          "How to Read It: Four pages. Read the introduction first while counting its paragraphs and checking its opening words, then read the rest as an annotation of what those three paragraphs just did."
+        ]
+      },
+      {
+        heading: "3 · Detailed Explanation: The Three-Paragraph Architecture & Draconian Editing",
+        body: [
+          "The Problem He Is Solving: Barney opens by acknowledging existing guidance—that theory papers should be creative (Weick), interesting (Davis), built on clear constructs (Suddaby) and boundary conditions (Busse et al.), with provocative implications (Whetten). Yet those insights remain abstract and hard to execute on a blank page. Notice how Barney’s own opening paragraph models his rule: he names the conversation, distills what is known, and pivots with ‘However.’",
+          "Paragraph 1 — Name and Distill the Conversation: Sentence 1 must explicitly identify the scholarly conversation the paper joins (Barney’s own first sentence names ‘how to write and publish theory papers in top management journals’). While inductive empirical papers may open with a phenomenon before shifting to theory, theory papers should open directly with the theoretical conversation. The next two or three sentences summarize main traditions and core findings. As Barney warns: ‘Armed with a computer and a reasonable bibliographic database, almost anyone can generate a long list of papers… This is different from knowing the literature well enough to distill its essential features into two or three sentences.’ Compression, not citation volume, demonstrates mastery.",
+          "Paragraph 2 — Pivot With ‘However’ to a Consequential Unresolved Issue: Paragraph 2 identifies an unresolved theoretical issue and proves why it matters, signaled visibly by starting with ‘However.’ Legitimate justifications include unarticulated empirical implications, unexplored boundary conditions, relaxing a core assumption to alter predictions, or linking two previously separate theories. Barney’s sharpest warning targets the most common doctoral error: ‘One unacceptable reason why a theoretical issue is important is simply that it has not been addressed previously. There are literally thousands of issues associated with a particular theory that have not been addressed previously.’ Echoing Murray Davis (1971), an unstudied gap without stakes lands as ‘that’s irrelevant.’",
+          "Paragraph 3 — State One Question Plainly & Preview the Answer: Sentence 1 begins directly: ‘The purpose of this paper is…’ followed by a single, simple, declarative research question—without ornament or suspense. Barney diagnoses three reasons authors fail here: (1) they do not yet understand their own question, (2) they are chasing multiple questions (‘papers that are about two or more research questions are usually about no research questions’), or (3) they hide behind an ‘exhaustive’ (or ‘exhausting’) literature review before stating the question. Multiple propositions are fine only when they explore dimensions of one core question. The remainder of Paragraph 3 states the paper’s conclusion (‘It concludes that X has an important impact on Y’) and a few major implications—without trying to summarize the entire theoretical argument (‘If this argument can be summarized in a single paragraph, it probably is not much of an argument’) and without listing secondary contributions to practice or teaching that dilute the main takeaway.",
+          "Length & Draconian Editing (1.5 Pages, Cut 20% Twice): Barney recommends keeping the entire introduction to approximately 1.5 manuscript pages (with ‘no microfonts and no quarter-inch margins’). To achieve that precision, authors should write a full draft, cut 20%, and then cut 20% again—leaving roughly 64% of the original text. Busy reviewers have little patience for wading through seven pages of prose just to discover what a paper is about.",
+          "Editorial Restraint (What He Does Not Claim): Barney closes with rare editorial humility: this structure is not the only valid format, a sharp introduction cannot rescue a thin paper, and applying—or ignoring—this template is never by itself a criterion for accepting or rejecting a manuscript at AMR. Yet while a strong introduction does not guarantee publication, an unclear one virtually guarantees rejection."
+        ],
+        figure: {
+          caption: "Figure 1 · Barney’s 1.5-Page Theory Introduction Blueprint (3 Paragraphs · 90 Seconds)",
+          nodes: [
+            {
+              tag: "Paragraph 1 • Anchor",
+              title: "Name & Distill the Conversation",
+              detail: "Sentence 1 names the target literature; 2–3 sentences distill core traditions and findings without turning into a literature review."
+            },
+            {
+              tag: "Paragraph 2 • Pivot (‘However…’)",
+              title: "Unresolved Issue + Stakes",
+              detail: "Signal the turn with ‘However,’ specify the theoretical puzzle, and prove why resolving it matters beyond ‘nobody has studied this.’"
+            },
+            {
+              tag: "Paragraph 3 • Commit (‘The purpose…’)",
+              title: "One Question + Core Conclusion",
+              detail: "State one declarative research question, preview the central conclusion and implications, and stop at ~1.5 pages after cutting 20% twice."
+            }
+          ]
+        },
+        table: {
+          headers: ["Slot in Introduction", "Required Content", "Self-Diagnostic Test"],
+          rows: [
+            ["Paragraph 1 · Sentence 1", "The specific scholarly conversation you are joining", "Could a stranger identify your subfield from Sentence 1 alone?"],
+            ["Paragraph 1 · Sentences 2–4", "Distillation of main research traditions & core findings", "Have you synthesized core logic, or dumped a citation list?"],
+            ["Paragraph 2 · First Word", "‘However’ (or an equally unmistakable pivot)", "Is the exact boundary between received wisdom and tension visible?"],
+            ["Paragraph 2 · Remainder", "The unresolved theoretical issue & why it matters", "Is your rationale stronger than ‘no prior study has examined this’?"],
+            ["Paragraph 3 · Sentence 1", "‘The purpose of this paper is…’ + single question", "One plain declarative sentence—one question, zero ornament?"],
+            ["Paragraph 3 · Remainder", "Direct preview of the answer & primary implications", "Did you state the conclusion without summarizing the whole argument?"],
+            ["Entire Introduction", "~1.5 manuscript pages (standard font & margins)", "Did you draft, cut 20%, and cut 20% again (~64% remaining)?"]
+          ]
+        }
+      },
+      {
+        heading: "4 · Key Concepts",
+        body: [
+          "Positioning: Making a paper’s theoretical contribution immediately visible and locatable—showing which conversation it enters, what puzzle it resolves, and what it concludes.",
+          "The conversation: Anne Huff’s metaphor of scholarship as an ongoing dialogue; an author must establish which discussion they are entering before attempting to shift it.",
+          "Distillation: Compressing a body of literature into two or three incisive sentences capturing its central traditions—demonstrating deep mastery rather than database-search volume.",
+          "The unresolved theoretical issue: A specific conceptual tension, unexamined boundary condition, or questionable assumption whose resolution alters theoretical understanding—distinct from a mere empirical gap.",
+          "The one-question rule: Every paper must answer a single central research question; papers attempting to answer two or more questions usually answer none.",
+          "Draconian editing: Writing a complete draft, cutting 20%, and cutting 20% again so roughly two-thirds of the sharpest prose survives."
+        ]
+      },
+      {
+        heading: "5 · Theory Lab Interpretation: Why 1.5 Pages Differs From AMJ’s 3 Pages",
+        body: [
+          "Where the Blueprint Actually Hurts: Two slots in Barney’s table trip up almost every draft. First is the ‘why does it matter’ slot: writing ‘however, little research has examined X in context Y’ describes literature coverage, not theoretical importance—leaving out the sentence that must follow explaining why that absence distorts our understanding. Second is the one-sentence research question: when authors struggle to write one declarative sentence, it is usually because an empirical interest and a theoretical interest are tangled together. Separate them into two sentences, pick which one the paper actually answers, and move the other to future research.",
+          "Resolving the Apparent Clash With Grant & Pollock (2011): Last Tuesday, Grant and Pollock recommended three double-spaced pages for an introduction; Barney recommends 1.5 manuscript pages. Same decade, same discipline, two flagship editors—and a factor of two between them. This is not contradiction; it is genre calibration. AMJ publishes empirical studies whose openings must hook readers, problematize a literature, and motivate a research design and dataset. AMR publishes pure theory, where the entire manuscript is the theoretical argument, so the opening needs half the space. Calibration follows the journal’s mission, echoing Kilduff (2007).",
+          "What Self-Application Proves: Writing the editorial inside the exact three-paragraph form it prescribes makes Barney’s claim immediately falsifiable—readers can judge in four pages whether the structure reads fluidly or feels mechanical. Very few authors of writing advice submit their own prose to the rules they teach.",
+          "Where the Essay Is Weak: First, although explicitly designed for conceptual papers at AMR, the template is often misapplied to qualitative inductive papers, where opening with an established theoretical conversation before presenting the empirical puzzle misrepresents inductive discovery. Second, ‘However’ has hardened into a minor doctoral dogma even though Barney called it merely ‘sufficient.’ Third, compressing complex process, multi-level, or comparative studies into a single question can artificially flatten linked inquiries. Finally, optimizing for 90-second reviewer legibility inherently favors work that fits recognizable conversations, penalizing truly novel ideas that must invent their own audience."
+        ],
+        table: {
+          headers: ["Dimension", "Grant & Pollock (2011) · AMJ", "Barney (2018) · AMR"],
+          rows: [
+            ["Paper Genre", "Empirical hypothesis-testing & qualitative studies", "Pure conceptual / theory-building manuscripts"],
+            ["Target Intro Length", "~3.0 double-spaced pages", "~1.5 manuscript pages (after two 20% cuts)"],
+            ["Opening Move", "Provocative quote, vignette, or Main Street / Ivory Tower trend", "Sentence 1 directly names the target scholarly conversation"],
+            ["Core Workload", "Hook + literature problematization + empirical design motivation", "Distill literature (¶1) → ‘However’ puzzle (¶2) → One question & answer (¶3)"]
+          ]
+        }
+      },
+      {
+        heading: "6 · Apply the Learning: The Ten-Minute Blank-Page Rebuild & Six-Point Audit",
+        body: [
+          "The Ten-Minute Blank-Page Rebuild: Do not line-edit your existing introduction. Open a fresh blank document, hide your old draft, and write three paragraphs from scratch following Barney’s three slots (Conversation → ‘However’ + Stakes → ‘The purpose of this paper is…’ + Conclusion). Compare the two versions afterward: the rebuild is almost always half the length and exposes whether Paragraph 2 was previously missing.",
+          "The Two-Cut Discipline: Take your drafted introduction and cut 20% of the word count, then cut 20% again. Target throat-clearing openers (‘In recent years, scholars have increasingly…’), redundant adjectives, and structural roadmap paragraphs (‘Section 2 reviews…’). Roughly 64% remains, and clarity rises sharply."
+        ],
+        table: {
+          headers: ["Diagnostic Check", "What a Failure Signals"],
+          rows: [
+            ["1. Does Sentence 1 name the scholarly conversation?", "You opened with a broad truism, empirical setting, or method instead of the literature"],
+            ["2. Are Sentences 2–4 distillation rather than a list?", "You pasted a string of citations instead of synthesizing core traditions"],
+            ["3. Is there an unmistakable pivot (‘However’)?", "The reader cannot locate where existing consensus breaks down"],
+            ["4. Is the importance stronger than ‘not yet studied’?", "You have described an empirical gap without a theoretical reason (Davis’s ‘irrelevant’)"],
+            ["5. Can the research question fit in one plain sentence?", "Either the core question is still unformed or two separate papers are entangled"],
+            ["6. Did you preview the conclusion, not summarize the logic?", "If your full theoretical argument fits in one paragraph, the argument may be thin"]
+          ]
+        }
+      },
+      {
+        heading: "7 · Further Reading & Series Continuation",
+        body: [
+          "Companion Editorial by Barney: Barney, J. B. (2018). Editor’s comments: Theory contributions and the AMR review process. Academy of Management Review, 43(1), 1–4 (Week 7, Tuesday—explaining how AMR associate editors evaluate normal vs. revolutionary theory contributions).",
+          "Empirical Counterpart on Introductions: Grant, A. M., & Pollock, T. G. (2011). Publishing in AMJ, part 3: Setting the hook. Academy of Management Journal, 54(5), 873–879 (Week 3, Tuesday).",
+          "Works Cited in Barney’s Opening Paragraph: Davis, M. S. (1971). That’s interesting! (Week 1, Saturday); Whetten, D. A. (1989). What constitutes a theoretical contribution? (Week 3, Saturday); Weick, K. E. (1989). Theory construction as disciplined imagination (Week 4, Saturday); and Corley, K. G., & Gioia, D. A. (2011). Building theory about theory building (Week 12, Saturday).",
+          "Additional AMR Craft Editorials Named by Barney: Suddaby, R. (2010). Editor’s comments: Construct clarity in theories of management and organization. Academy of Management Review, 35(3), 346–358; and Ragins, B. R. (2012). Editor’s comments: Reflections on the craft of clear writing. Academy of Management Review, 37(4), 493–501.",
+          "Series 1 Navigation: Previous — B03 · The Theory Lab · Week 3, Saturday: Whetten (1989), What constitutes a theoretical contribution? Next — B04 · The Theory Lab · Week 4, Saturday: Weick (1989), Theory construction as disciplined imagination. Then — A05 · The Editor’s Desk · Week 5, Tuesday: Bono & McNamara (2011) on research design. Carousel Deck: W4 Tuesday · The Editor’s Desk 04 (9 portrait cards)."
+        ]
+      }
+    ],
+    examples: [
+      {
+        type: "Documented",
+        label: "Barney’s Self-Exemplifying Editorial Introduction (2018)",
+        text: "Barney constructs the opening of his own 2018 AMR editorial using the exact three-paragraph blueprint he prescribes: Paragraph 1 names the conversation on writing theory papers and distills prior guidance (Weick, Davis, Suddaby, Whetten); Paragraph 2 begins with ‘However’ to highlight that abstract advice remains hard to implement; Paragraph 3 opens with ‘The purpose of this paper is…’ to offer a concrete framing structure."
+      },
+      {
+        type: "Illustrative",
+        label: "Rewriting ‘Little Research Has Examined X’ Into a Theoretical Stake",
+        text: "Writing ‘However, little research has examined community trust in high-altitude social enterprises’ states only a coverage gap. Revising it to ‘However, existing contracting theory assumes enforceable formal institutions; when exchange relies on enduring community obligation, transaction-cost mechanisms operate in reverse’ supplies the theoretical stake Barney requires."
+      },
+      {
+        type: "Contested",
+        label: "1.5-Page Theory Openings vs. Inductive & Paradigm-Shifting Papers",
+        text: "While Barney’s three-paragraph structure maximizes 90-second reviewer legibility for deductive theory papers, qualitative inductive papers often need to open with an empirical mystery before introducing theory, and genuinely path-breaking work that lacks an established scholarly conversation can be penalized by templates expecting an immediate literature anchor."
+      }
+    ],
+    limitations:
+      "Barney (2018) calibrates his 1.5-page, three-paragraph structure specifically for deductive conceptual manuscripts at AMR rather than empirical or inductive qualitative papers (which require ~3 pages as in Grant & Pollock, 2011). Treating ‘However’ or the one-question rule as rigid dogma can flatten multi-level or process research, and optimizing for quick reviewer legibility favors papers that fit existing conversations over genuinely path-breaking ideas."
+  },
 ];
