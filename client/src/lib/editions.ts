@@ -939,4 +939,150 @@ export const EDITIONS: EditionContent[] = [
     limitations:
       "Barney (2018) calibrates his 1.5-page, three-paragraph structure specifically for deductive conceptual manuscripts at AMR rather than empirical or inductive qualitative papers (which require ~3 pages as in Grant & Pollock, 2011). Treating ‘However’ or the one-question rule as rigid dogma can flatten multi-level or process research, and optimizing for quick reviewer legibility favors papers that fit existing conversations over genuinely path-breaking ideas."
   },
+  {
+    slug: "w4-saturday",
+    wk: 4,
+    day: "Saturday",
+    seriesLabel: "The Theory Lab",
+    title: "Theory Construction as Disciplined Imagination",
+    paperShort: "Karl E. Weick (1989) • Academy of Management Review • Research Note B04",
+    apaCitation:
+      "Weick, K. E. (1989). Theory construction as disciplined imagination. Academy of Management Review, 14(4), 516–531. https://doi.org/10.5465/amr.1989.4308385",
+    pdfPath: "/theory-lab/W4_Saturday_TL.pdf",
+    coreTakeaway:
+      "Demanding empirical validation too early strangles theory building before it starts. Theorizing is an artificial selection process inside the researcher’s head—governed by three controllable dials (detailed problem statements, independent thought trials, and diverse, fixed selection criteria) where ‘that’s interesting’ substitutes for proof while ideas are still forming.",
+    sections: [
+      {
+        heading: "1 · Start Here",
+        body: [
+          "Three Saturdays of this series have examined the finished artifact. Davis asked why some theories are remembered. Sutton and Staw listed what a theory is not. Whetten named the four building blocks a theory is made of. None of them tells you what happens in the quiet hours when you are actually trying to think of something.",
+          "This Saturday opens that black box, beginning with a sharp diagnosis: ‘Theorists often write trivial theories because their process of theory construction is hemmed in by methodological strictures that favor validation rather than usefulness.’ Trivial theories do not come from lazy scholars—they come from well-trained ones taught to ask ‘Can I prove this?’ at the exact moment that is the wrong question.",
+          "Weick argues that theorizing is an evolutionary process of variation, selection, and retention run inside your own mind—and because you control both the variation and the selection criteria, you can deliberately improve the quality of what survives. His title captures both halves of the craft: disciplined imagination.",
+          "Learning Outcomes: After reading this note, you should be able to (1) explain why demanding proof too early produces dull theory, (2) name the three dials controlling theorizing quality and turn at least one this week, (3) spot when ten apparent ideas are really one dependent idea stretched out, and (4) explain what ‘that’s interesting’ does epistemologically during idea generation."
+        ]
+      },
+      {
+        heading: "2 · The Original Scholarship & How to Read It",
+        body: [
+          "Publication Details: Academy of Management Review, Vol. 14, Issue 4 (October 1989), pp. 516–531. DOI: 10.5465/amr.1989.4308385. Length: Sixteen pages. Part of AMR’s landmark October 1989 Special Forum on Theory Building alongside Whetten (pp. 490–495, Week 3 Saturday) and Bacharach (pp. 496–515, Week 6 Saturday).",
+          "How to Read It: Weick writes in an associative, dense style that rewards slow reading and punishes skimming. Read the abstract first, then focus closely on the three core sections covering problem statements, thought trials, and selection criteria. Follow his running radar-navigation illustration throughout rather than treating it as mere decoration."
+        ]
+      },
+      {
+        heading: "3 · Detailed Explanation: Artificial Selection & The Three Dials",
+        body: [
+          "Decoupling Theorizing From Validation: Conventional methods training sidelines mapping, conceptual development, and speculative thought. Weick’s procedural core is clear: ‘Theory cannot be improved until we improve the theorizing process, and we cannot improve the theorizing process until we describe it more explicitly, operate it more self-consciously, and decouple it from validation more deliberately.’ Decoupling does not mean abandoning proof—it means separating generation from verification in time so bold conjectures are not killed at birth.",
+          "Theory as a Dimension, Not a Category: Reframing Sutherland’s definition (‘an ordered set of assertions about a generic behavior or structure assumed to hold throughout a significantly broad range of specific instances’), Weick treats theory as a continuum rather than a binary box. The right question is not ‘Is this a theory?’ but ‘How much of a theory is this?’—anticipating his 1995 ASQ debate with Sutton and Staw (Week 8 Saturday). Quality rests on plausibility across seven indicators: interesting rather than obvious, irrelevant, or absurd (echoing Davis, 1971); obvious in novel ways; a source of unexpected connections; high in narrative rationality; aesthetically pleasing; or correspondent with presumed realities.",
+          "The Evolutionary Model — Artificial Selection: Unlike biological evolution, where blind mutations face external environmental selection, theorizing is artificial selection (like a plant breeder): the researcher designs the problem trigger, generates mental conjectures (thought trials), and applies explicit selection tests. Because you control both variation and selection, you can turn three dials to raise theoretical quality.",
+          "Dial 1 — Fuller Problem Statements: Organizational scholars pick urgent real-world problems rather than tool-driven puzzles, leaving problem statements broad in scope but thin in detail. Writing the problem out explicitly—surfacing hidden assumptions about actors, outcomes, and time—opens solution paths a compressed sentence hides.",
+          "Dial 2 — Numerous, Independent Thought Trials: Human thinking is ‘grooved, habituated, redundant.’ Weick exposes this through Lave and March’s classic generalization ladder (‘Little men argue with big men’ → ‘Little people argue with big people’ → ‘Physically disadvantaged argue with advantaged’ → ‘Inequalities in one domain lead to aggression in another’). What looks like four thought trials is actually one trial repeated—committing both the independence failure (each step depends on the prior step) and the generality failure (by step four, the proposition no longer explains the original observation). At the field level, using Astley and Van de Ven’s four paradigms, five conjectures crossing quadrants outperform twenty generated inside one familiar quadrant. Remedies include strong classification, heterogeneous teams, eclecticism, and randomizing devices.",
+          "Dial 3 — Diverse, Consistent Selection Criteria: Selection cannot rely solely on ‘Does this solve the problem?’ Theorists must weigh plausibility, coherence, elegance, simplicity, and usefulness—and lock those criteria in advance. Weick’s six-word warning exposes how scholars fool themselves: ‘Every conjecture can satisfy some criterion.’ Changing goalposts after seeing an idea destroys selection entirely.",
+          "‘That’s Interesting’ as a Substitute for Validation & The Radar Illustration: Because empirical proof does not exist while a theory is still being built, the jolt of overturned assumptions (‘interest’ in Davis’s sense) serves as a legitimate surrogate for validation. Weick illustrates this through night radar navigation: a ship emits radar pulses (variation), reads returning echoes (selection), and steers safely by a screen representation rather than colliding with rocks. Shifting the frame, he asks why radar-equipped ships still collide—listing six genuinely independent conjectures (operator skill, screen design, visual illusion, stress/fatigue, insurance incentives, and Perrow’s explanation that captains normalize ambiguous signals as safe). Just as radar echoes substitute for physical collisions, interest substitutes for empirical proof until testing becomes possible."
+        ],
+        figure: {
+          caption: "Figure 1 · Weick’s Artificial Selection Engine for Theory Construction",
+          nodes: [
+            {
+              tag: "Dial 1 • Trigger (Variation Input)",
+              title: "Detailed Problem Statement",
+              detail: "Expand thin problem prompts into rich, explicit descriptions surfacing hidden assumptions about actors, outcomes, and time."
+            },
+            {
+              tag: "Dial 2 • Search (Variation Volume & Independence)",
+              title: "Heterogeneous Thought Trials",
+              detail: "Generate multiple independent conjectures across theoretical quadrants rather than stretching one grooved idea up an abstraction ladder."
+            },
+            {
+              tag: "Dial 3 • Filter (Disciplined Retention)",
+              title: "Fixed, Multi-Criteria Selection",
+              detail: "Apply diverse criteria (plausibility, explanatory power, simplicity, interest, usefulness) consistently without moving goalposts."
+            }
+          ]
+        },
+        table: {
+          headers: ["Theorizing Dial", "What Weick Argues", "Common Failure Mode", "Practical Remedy"],
+          rows: [
+            ["1. Problem Statements", "Accuracy & detail trigger richer solution paths", "Wide scope, thin detail; hidden premises", "Triple the problem length; list every implicit assumption"],
+            ["2. Thought Trials", "Quality rises with count & independence of conjectures", "Grooved thinking; dependent ladders (Lave & March)", "Cross paradigm quadrants; use heterogeneous teams or randomizers"],
+            ["3. Selection Criteria", "Multiple diverse tests applied consistently", "Moving goalposts (‘every conjecture satisfies some criterion’)", "Write 4–5 fixed criteria down before evaluating any idea"]
+          ]
+        }
+      },
+      {
+        heading: "4 · Key Concepts",
+        body: [
+          "Disciplined imagination: Theorizing modeled as controlled evolution—imagination supplies deliberate diversity in problem framing and conjectures, while discipline enforces consistent, pre-committed selection criteria.",
+          "Artificial selection: Variation, selection, and retention operated intentionally by the theorist, who controls both conjecture generation and evaluation rules.",
+          "Theory as a dimension: The view that generalizations vary by degree along a theoretical continuum rather than falling into a binary ‘theory vs. non-theory’ box.",
+          "Thought trial: A mental simulation testing a conjecture against a problem statement; valuable only when trials are numerous and genuinely independent.",
+          "Independence vs. generality failure: Two traps in abstraction ladders—deriving each idea from the previous one (creating an illusion of variation) and abstracting so far that the proposition no longer explains the starting observation.",
+          "Interest as validation substitute: Using the recognition of overturned assumptions (Davis, 1971) as an interim selection signal when empirical proof is not yet possible."
+        ]
+      },
+      {
+        heading: "5 · Theory Lab Interpretation: The Half-Quoted Title & The One-Minute Test",
+        body: [
+          "The Quotation Always Cut in Half: Weick (1989) is arguably the most misquoted paper in management. Scholars invoke ‘disciplined imagination’ when they mean imagination alone—using Weick to defend loose speculation or resist methodological rigor. Read closely, Weick demands more criteria, more diverse criteria, and stricter consistency than standard methods require. His critique is not against rigor; it is against applying empirical verification prematurely during idea generation, when premature proof kills bold conjectures.",
+          "How to Tell If Ten Ideas Are Really One: Lave and March’s ladder gives you a one-minute diagnostic. List the alternative explanations in your proposal and ask of each: ‘Could I have conceived this conjecture without first thinking of the one above it?’ If the answer is no, you have one idea with the abstraction dial turned—not independent thought trials. In practice, asking what an economist, a psychologist, and an anthropologist would each say about the exact same observation produces three rough, independent trials that outperform ten polished variations inside one paradigm.",
+          "The Cheapest Dial Nobody Turns: Most researchers obsess over brainstorming conjectures while leaving Dial 1 untouched. Expanding a one-sentence problem statement to three times its length—spelling out who is involved, what counts as an outcome, and over what time horizon—frequently reveals two or three distinct research problems tangled inside one sentence, setting up Alvesson and Sandberg’s problematization method next week.",
+          "Where the Paper Is Weak: First, Weick’s central proposition—that theory quality varies with problem detail, trial independence, and criterion diversity—remains largely untested empirically nearly four decades later. Second, the evolutionary metaphor can subtly imply that surviving ideas represent scientific progress, whereas fields can retain consensus-pleasing theories for decades without explaining reality (a critique Pfeffer sharpens in Week 20). Third, unlike Barney’s concrete paragraph-by-paragraph template on Tuesday, Weick offers meta-level guidance without specifying exact operational rules, wrapped in associative prose that demands patience."
+        ],
+        table: {
+          headers: ["Lave & March Ladder Step", "Proposition", "Weick’s Diagnostic Verdict"],
+          rows: [
+            ["Rung 1 (Observation)", "Little men often start arguments in the presence of big men", "Concrete starting puzzle anchored in specific actors and behavior"],
+            ["Rung 2 (Dependent Step)", "Little people often start arguments in the presence of big people", "Independence failure: mechanically derived from Rung 1, not a new trial"],
+            ["Rung 3 (Dependent Step)", "Physically disadvantaged often start arguments with advantaged", "Still one grooved idea; broadens labels without adding mechanism"],
+            ["Rung 4 (Over-Abstracted)", "Inequalities in one domain lead to aggression in another", "Generality failure: too abstract to explain why physical stature triggers arguments"]
+          ]
+        }
+      },
+      {
+        heading: "6 · Apply the Learning: Turning All Three Dials This Week",
+        body: [
+          "Turn Dial 1 Today (Triple the Problem Statement): Take the core problem of your current manuscript and rewrite it at three times its present length. Explicitly state (a) who is involved, (b) what counts as an outcome, (c) the time horizon, and (d) what must be true for the problem to matter. Check whether one sentence was hiding multiple distinct puzzles.",
+          "Turn Dial 2 This Week (Force Cross-Quadrant Trials): Audit your alternative explanations using the independence test (‘Could I have thought of B without A?’). Then write one rough conjecture each from three outside disciplines or paradigms—accepting crudeness during variation because selection comes later.",
+          "Turn Dial 3 Before Evaluating (Lock the Goalposts): Write down four or five fixed selection criteria before scoring any conjecture so you cannot unconsciously shift standards to save a pet idea."
+        ],
+        table: {
+          headers: ["Fixed Selection Criterion", "Diagnostic Question to Ask Every Conjecture", "What Failure Looks Like"],
+          rows: [
+            ["1. Explanatory Power", "Does this directly explain the specific observation that triggered the study?", "Over-abstracted propositions (Lave & March Rung 4)"],
+            ["2. Plausibility", "Would a skeptical colleague find the underlying causal mechanism believable?", "Mechanisms that rely on implausible actor omniscience"],
+            ["3. Simplicity", "Does it explain the phenomenon with fewer assumptions than rival conjectures?", "Over-engineered models loaded with ad hoc moderators"],
+            ["4. Interest", "Does it challenge or overturn an assumption the audience currently holds?", "Safe truisms that confirm conventional wisdom (Davis, 1971)"],
+            ["5. Usefulness", "Does anything concrete change in research or practice if this conjecture holds?", "Curiosities that fail the ‘so what?’ test"]
+          ]
+        }
+      },
+      {
+        heading: "7 · Further Reading & Act I Closure",
+        body: [
+          "The Direct Sequel (Week 8, Saturday): Weick, K. E. (1995). What theory is not, theorizing is. Administrative Science Quarterly, 40(3), 385–390—expanding his claim that theory is a continuum of theorizing rather than a static binary category.",
+          "Companion Essays in the October 1989 AMR Forum: Whetten, D. A. (1989). What constitutes a theoretical contribution? Academy of Management Review, 14(4), 490–495 (Week 3, Saturday); and Bacharach, S. B. (1989). Organizational theories: Some criteria for evaluation. Academy of Management Review, 14(4), 496–515 (Week 6, Saturday).",
+          "Foundational Sources Cited by Weick: Campbell, D. T. (1974). Evolutionary epistemology (in P. A. Schilpp, Ed., The philosophy of Karl Popper, Open Court); Merton, R. K. (1968). On sociological theories of the middle range (Week 10, Saturday); and Lave, C. A., & March, J. G. (1975). An introduction to models in the social sciences (Harper & Row).",
+          "Series 1 Navigation & Act I Closure: Previous — A04 · The Editor’s Desk · Week 4, Tuesday: Barney (2018), Positioning a theory paper. Next — A05 · The Editor’s Desk · Week 5, Tuesday: Bono & McNamara (2011) on research design. Then — B05 · The Theory Lab · Week 5, Saturday: Alvesson & Sandberg (2011) on problematization. Carousel Deck: W4 Saturday · The Theory Lab 04 (9 portrait cards). Note: This research note closes Act I of Series 1 (Weeks 1–4, eight foundational works); from Week 5, the series turns to problematization, research design, and formal theory evaluation."
+        ]
+      }
+    ],
+    examples: [
+      {
+        type: "Documented",
+        label: "The Night Radar Navigation & Ship Collision Parallel",
+        text: "Weick (1989) uses radar both as a metaphor for theorizing—emitting pulses (variation) and reading screen echoes (selection) to steer without hitting rocks—and as a substantive puzzle: why do radar-equipped ships still collide? Generating six distinct conjectures (skill, screen design, illusion, stress, insurance incentives, and Perrow’s normalization of ambiguous signals) demonstrates independent thought trials in action."
+      },
+      {
+        type: "Illustrative",
+        label: "Cross-Disciplinary Thought Trials on One Observation",
+        text: "Rather than generating five minor variations inside organizational behavior, asking how an economist (incentive alignment), a cognitive psychologist (attentional tunneling), and an anthropologist (ritual deference to hierarchy) would each explain the same organizational failure produces three genuinely independent conjectures."
+      },
+      {
+        type: "Contested",
+        label: "Untested Evolutionary Model vs. Prescriptive Precision",
+        text: "While Weick’s evolutionary model captures the messy cognitive reality of early theorizing, his core causal claim—that problem detail, trial independence, and criterion diversity produce superior theory—remains empirically untested, and evolutionary retention can preserve consensus-pleasing theories that explain little (a critique Pfeffer advances in Week 20)."
+      }
+    ],
+    limitations:
+      "Weick (1989) offers a rich phenomenological account of how theorizing unfolds before formal testing, yet his central prediction—that theory quality varies with problem detail, trial independence, and criterion diversity—remains largely untested empirically. Evolutionary selection can also retain consensus-pleasing ideas rather than accurate ones, and his associative prose gives fewer operational instructions than structured frameworks like Barney (2018)."
+  },
 ];
