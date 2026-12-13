@@ -1085,4 +1085,159 @@ export const EDITIONS: EditionContent[] = [
     limitations:
       "Weick (1989) offers a rich phenomenological account of how theorizing unfolds before formal testing, yet his central prediction—that theory quality varies with problem detail, trial independence, and criterion diversity—remains largely untested empirically. Evolutionary selection can also retain consensus-pleasing ideas rather than accurate ones, and his associative prose gives fewer operational instructions than structured frameworks like Barney (2018)."
   },
+  {
+    slug: "w5-tuesday",
+    wk: 5,
+    day: "Tuesday",
+    seriesLabel: "The Editor's Desk",
+    title: "Publishing in AMJ, Part 2: Research Design",
+    paperShort: "Joyce E. Bono & Gerry McNamara (2011) • Academy of Management Journal • Research Note A05",
+    apaCitation:
+      "Bono, J. E., & McNamara, G. (2011). From the editors. Publishing in AMJ, part 2: Research design. Academy of Management Journal, 54(4), 657–660. https://doi.org/10.5465/amj.2011.64869441",
+    pdfPath: "/theory-lab/W5_Tuesday_ED.pdf",
+    coreTakeaway:
+      "Alongside topic choice, research design is the second decision that generally cannot be fixed during journal revision. Most management questions secretly imply change or causation—and when researchers pair a change question with single-wave cross-sectional data, no statistical estimator can rescue the mismatch.",
+    sections: [
+      {
+        heading: "1 · Start Here",
+        body: [
+          "Two editors of the Academy of Management Journal sit down to write about research design, and they begin by admitting that they have nothing new to tell you: every doctoral scholar takes a methods course teaching that design should follow the research question and avoid threats to validity.",
+          "Pause on that opening. Instead of delivering another textbook lecture on validity, Bono and McNamara examined their own editorial decision letters from the past year and catalogued which design failures actually led to rejection at AMJ. That produces a far more practical—and uncomfortable—document: not an abstract ideal of good design, but an empirical map of what fails on the receiving end.",
+          "Beneath their entire catalogue sits one sentence connecting this installment to Week 2: ‘The fundamental design of a study cannot be altered during the revision process.’ Week 2 showed that topic choice is largely irreversible; this week names the second irreversible decision. Both are settled before a single word of the manuscript is drafted.",
+          "Learning Outcomes: After reading this note, you should be able to (1) explain why most management research questions are implicitly about change and what that means for cross-sectional data, (2) run a one-sentence verb test on your research question to spot a design mismatch, (3) justify every control variable individually using the three-condition test or drop it, and (4) explain why claiming a theoretical mechanism creates an empirical measurement obligation."
+        ]
+      },
+      {
+        heading: "2 · The Original Scholarship & Author Pairing",
+        body: [
+          "Publication Details: Academy of Management Journal, Vol. 54, Issue 4 (August 2011), pp. 657–660. DOI: 10.5465/amj.2011.64869441. Length: Four pages. Type: From the Editors (Part 2 of the seven-part ‘Publishing in AMJ’ series; not peer reviewed).",
+          "Why the Pairing of Authors Matters: Joyce Bono researches leadership and personality in the micro tradition using surveys and experiments; Gerry McNamara researches strategic decision-making and governance in the macro tradition using archival and panel data. The editorial pairs one scholar from each side to show that the exact same three families of design failure recur across the micro-macro divide.",
+          "How to Read It: Four pages structured around three failure families. Read it alongside your current project outline and mark the paragraph describing a compromise you are considering—there is almost certainly one."
+        ]
+      },
+      {
+        heading: "3 · Detailed Explanation: Three Families of Design Failure & The Multi-Study Remedy",
+        body: [
+          "The Practical Predicament: Matching design to question is as much art as science, and external access constraints frequently limit optimal designs. However, Bono and McNamara warn: ‘if such constraints become the central driver of design decisions, the outcome is a manuscript with many plausible alternative explanations for the results, which leads ultimately to rejection.’ Access constraints do not cause rejection—designing around access constraints without adjusting the research question does.",
+          "Family 1 — Mismatch Between Question and Design (The Largest Failure): Cross-sectional data are not inherently flawed, nor are AMJ editors biased against them. Rejection happens because most management questions implicitly address change or causality—whether leadership changes affect firm investment (macro) or managerial behaviors reduce employee turnover (micro). As the editors state bluntly: ‘Researchers simply cannot develop strong causal attributions with cross-sectional data, nor can they establish change, regardless of which analytical tools they use.’ Neither SEM nor instrumental variables creates a second time point that was never measured. By contrast, Nyberg, Fulmer, Gerhart, and Carpenter (2010) used panel data and fixed-effects regression to model within-firm changes in CEO-shareholder alignment over time. Similarly, sample and procedure fit depends on the question: asking undergraduates with minimal work experience to make executive hiring decisions is a poor fit, whereas asking those same students to choose which manager they prefer to work for in a scenario experiment fits cleanly (just as Devers, Wiseman, & Holmes, 2007, matched executive MBAs with contingent-pay experience to stock-option valuation). Crucially, authors must explicitly justify sample and procedural fit inside the manuscript.",
+          "Family 2 — Measurement and Operationalization: Validity cannot be retrofitted after data collection. Authors must bound constructs clearly to avoid Block’s (1995) jingle-jangle fallacies (assuming identical labels measure identical constructs, or different labels measure different ones) and avoid ‘construct drift’—introducing organizational legitimacy in the front end and discussing reputation or status by the Discussion section. Three specific errors dominate: (a) inappropriate adaptation of scales—dropping or rewriting items without printing full items in an appendix, demonstrating convergent validity against the full scale, or testing nomological network correlations; (b) inappropriate application—repurposing an archival proxy (such as restaurant format changes, previously used for strategic change) to measure an unrelated construct like organizational search; and (c) common method variance—collecting predictors and criteria from the same source via one method, inflating correlations through rater, item, or context effects. Sloppy operationalization also prevents future meta-analyses from cumulating knowledge.",
+          "Family 3 — Model Specification (Controls and Mediators): Control variables belong in a model only when they pass three conditions: (1) a theoretical or empirical expectation of correlation with the dependent variable, (2) a strong expectation of correlation with the independent variable(s), and (3) a logical reason the variable is not itself a central predictor or mediator. Omitting qualifying controls creates omitted variable bias; dumping in standard controls without justification consumes degrees of freedom and distorts Type I and Type II error rates. Equally critical is operationalizing mediators: claiming a mechanism in theory creates an empirical duty to measure it. In mature literatures such as transformational leadership, studying single mediators in isolation—ignoring conceptually related, already-established mediators—prevents authors from proving that their proposed mechanism adds genuine novelty.",
+          "The Pragmatic Remedy — Series of Studies: Because virtually every single-study design has validity trade-offs, Bono and McNamara urge authors to stop trying to build one flawless study and instead combine multiple studies or samples whose strengths offset each other—such as pairing a field survey with a controlled laboratory experiment (Grant & Berry, 2011) or testing robustness across multiple industry datasets (Beck, Brüderl, & Woywode, 2008). Notably, AMJ explicitly permits multi-study manuscripts to exceed its standard forty-page guideline."
+        ],
+        figure: {
+          caption: "Figure 1 · Bono & McNamara’s Three Families of Design Rejection & The Multi-Study Remedy",
+          nodes: [
+            {
+              tag: "Failure Family 1 • Largest Cause",
+              title: "Question–Design Mismatch",
+              detail: "Testing implicit change or causal verbs with single-wave cross-sectional data, or failing to justify sample and temporal procedure fit."
+            },
+            {
+              tag: "Failure Family 2 • Construct Integrity",
+              title: "Measurement & Construct Drift",
+              detail: "Jingle-jangle confusion, shifting constructs between intro and discussion, unvalidated scale cuts, mismatched archival proxies, and CMV."
+            },
+            {
+              tag: "Failure Family 3 • Causal Architecture",
+              title: "Misspecified Controls & Mediators",
+              detail: "Ritualistic control blocks failing the three-condition test, or claiming mediating mechanisms without measuring or comparing rival paths."
+            }
+          ]
+        },
+        table: {
+          headers: ["Design Dimension", "Weak / Rejected Execution", "Strong / Publishable Execution"],
+          rows: [
+            ["Change & Causal Questions", "Cross-sectional survey analyzed with SEM to claim X ‘increases’ or ‘drives’ Y", "Panel fixed-effects design (Nyberg et al., 2010) or randomized experiment"],
+            ["Convenience Samples", "Undergraduates making executive hiring decisions they have never faced", "Undergraduates selecting a preferred supervisor, or eMBAs valuing stock options"],
+            ["Scale Adaptation", "Cutting items silently without appendix disclosure or validity checks", "Full items in appendix + convergent validity subsample + nomological tests"],
+            ["Control Variables", "Importing a standard demographic/firm block ‘consistent with prior work’", "Individually justifying each control via DV link, IV link, and non-mediator role"],
+            ["Mediating Mechanisms", "Theorizing why A affects B without measuring M, or ignoring known rivals", "Directly measuring M alongside established rival mechanisms in mature fields"],
+            ["Handling Constraints", "Compromising heavily inside one flawed study and apologizing in Limitations", "Pairing two modest studies with complementary validity strengths (e.g., field + lab)"]
+          ]
+        }
+      },
+      {
+        heading: "4 · Key Concepts",
+        body: [
+          "Design–question match: The central criterion of empirical research design—whether the chosen data structure, sample, and timeline can logically answer the exact research question posed.",
+          "The implicit change question: Any research question framed around effects, reductions, drivers, or consequences—which inherently requires longitudinal measurement or experimental manipulation rather than single-wave cross-sectional data.",
+          "Jingle-jangle fallacies (Block, 1995): The jingle fallacy assumes two scales sharing the same label measure the same construct; the jangle fallacy assumes two scales with different labels measure distinct constructs.",
+          "Construct drift: Introducing and measuring one construct in the front end of a paper while interpreting findings in the Discussion through a neighboring construct (e.g., shifting from legitimacy to reputation).",
+          "Common method variance (CMV): Systematic measurement error produced when predictor and outcome variables come from the same respondent via the same method at the same time.",
+          "The three-condition control test (Becker, 2005): A control variable earns inclusion only if it correlates with the DV, correlates with the IV, and is not itself a core theoretical predictor or mediator.",
+          "The mediator obligation: Theorizing a causal mechanism in an empirical paper obligates the researcher to operationalize and test it—and to benchmark it against known rival mediators in mature domains.",
+          "Series-of-studies remedy: Overcoming the inevitable validity limits of any single study by combining multiple studies or samples with non-overlapping weaknesses."
+        ]
+      },
+      {
+        heading: "5 · Theory Lab Interpretation: The Two Locked Doors & The Verb Test",
+        body: [
+          "The Two Doors That Lock Behind You: Read alongside Week 2 (Colquitt & George on topic choice), this editorial reveals the true structure of the seven-part ‘Publishing in AMJ’ series. Five of the seven stages—introductions, hypothesis grounding, methods reporting, discussion, and qualitative framing—can be revised substantially between review rounds. Two decisions generally cannot be rescued once data collection ends: topic choice and core research design. Both are made before writing begins, often under time or access pressure, without realizing that the door has just locked.",
+          "Inference vs. Data Hierarchy: A quick reading of Bono and McNamara often produces the myth that AMJ rejects cross-sectional data out of hand. The editors explicitly state the opposite: cross-sectional designs are valuable when matched to cross-sectional questions (such as explaining structural configurations or contemporaneous variance across populations). When a scholar holds a strong cross-sectional dataset paired with a longitudinal question, apologizing in the Limitations section does nothing, and reaching for a fancier estimator fails. The only productive fix is changing the question to match what the data can genuinely answer.",
+          "The Thirty-Second Verb Test: Write your research question in one sentence and circle the main verb. If the verb is increases, reduces, leads to, shapes, drives, constrains, improves, or causes, your question is about change or causation. If your data were collected at a single point in time, you have an immediate design–question mismatch—catchable on a one-page proposal before spending a rupee on fieldwork.",
+          "What This Means for Research in India (And Constrained Settings): Scholars studying Indian enterprises—especially informal, rural, or high-altitude ventures—frequently face genuine barriers to multi-year panel access, making single-wave surveys the default design. Rather than importing a longitudinal question and apologizing for cross-sectional data, two high-leverage moves emerge from Bono and McNamara’s closing advice: (1) deploy a multi-study design—such as pairing a cross-sectional field survey of enterprises with a controlled scenario experiment testing the causal mechanism, or adding pre-survey qualitative interviews to verify the mechanism on the ground; or (2) let the setting inspire questions about cross-sectional variation and configuration that single-wave data answer cleanly.",
+          "Where the Editorial Is Weak: First, its outlook is almost exclusively quantitative—interpretive and inductive researchers must wait until Part 7 of the series (Bansal & Corley, 2012, Week 17 Tuesday) for guidance calibrated to qualitative design. Second, a catalogue of rejection reasons at one flagship journal is an empirical frequency list rather than a comprehensive theory of research design. Third, while design is fixed within a single review cycle, rejected cross-sectional studies often evolve into pilot studies or Wave 1 baselines over a multi-year research program."
+        ],
+        table: {
+          headers: ["Control Variable Condition", "Diagnostic Check", "Consequence of Violating"],
+          rows: [
+            ["Condition 1 · DV Link", "Is there a strong theoretical or empirical expectation it correlates with the dependent variable?", "Including irrelevant variables wastes degrees of freedom and inflates error"],
+            ["Condition 2 · IV Link", "Is there a strong expectation it correlates with the hypothesized predictor(s)?", "Without IV correlation, the variable cannot confound the focal relationship"],
+            ["Condition 3 · Non-Central Role", "Is there a logical reason it is neither a focal predictor nor a mediating mechanism?", "Controlling for a mediator artificially suppresses the true causal effect"]
+          ]
+        }
+      },
+      {
+        heading: "6 · Apply the Learning: The Thirty-Second Verb Test & Ten-Point Design Audit",
+        body: [
+          "Run the Thirty-Second Verb Test: Write your research question in one sentence. Check two boxes: (1) Does the main verb describe change or causal impact? (2) Were your data collected at one point in time? Two checkmarks mean a design–question mismatch—revise the research question before touching your statistical software.",
+          "Run the Controls Purge: List every control variable in your regression table and write one sentence beside each proving Conditions 1, 2, and 3. Drop any control inherited purely ‘because prior studies included it.’ Most drafts shed a third of their controls and become far easier to defend.",
+          "Run the Mediator Check: Write ‘A affects B because of M.’ Verify first that M is directly measured, and second that you have accounted for established, conceptually related mediators rather than treating M as if it operates in a vacuum."
+        ],
+        table: {
+          headers: ["Design Audit Check", "Specific Failure It Prevents"],
+          rows: [
+            ["1. Question–Design Alignment", "Asking a longitudinal change question with single-wave cross-sectional data (Family 1)"],
+            ["2. Sample Fit & Justification", "Using convenience samples without a task-experience match or explicit rationale in the text"],
+            ["3. Temporal Procedure Match", "Compressing multi-stage feedback and decision processes into one brief lab session"],
+            ["4. Construct Boundaries", "Jingle-jangle fallacies from overlapping or vaguely bounded construct definitions (Family 2)"],
+            ["5. Zero Construct Drift", "Shifting from one construct in the Introduction to a neighboring term in the Discussion"],
+            ["6. Scale Adaptation Evidence", "Shortening or rewording validated scales without an appendix list and validity checks"],
+            ["7. Source / Method Separation", "Common method variance from single-source, single-survey predictor and outcome measures"],
+            ["8. Three-Condition Controls", "Ritualistic control blocks that soak up degrees of freedom or mask mediation (Family 3)"],
+            ["9. Measured & Rival Mediators", "Theorizing mechanisms without measuring them or ignoring known competing pathways"],
+            ["10. Multi-Study Triangulation", "Relying on one compromised study when two modest studies with distinct strengths could triangulate"]
+          ]
+        }
+      },
+      {
+        heading: "7 · Further Reading & Series Continuation",
+        body: [
+          "Rest of the ‘Publishing in AMJ’ Series in Series 1: Colquitt, J. A., & George, G. (2011). Part 1: Topic choice (Week 2, Tuesday—the other irreversible decision); Grant, A. M., & Pollock, T. G. (2011). Part 3: Setting the hook (Week 3, Tuesday); Sparrowe, R. T., & Mayer, K. J. (2011). Part 4: Grounding hypotheses (Week 6, Tuesday); Zhang, Y., & Shaw, J. D. (2012). Part 5: Crafting the methods and results (Week 8, Tuesday); Geletkanycz, M., & Tepper, B. J. (2012). Part 6: Discussing the implications (Week 9, Tuesday); and Bansal, P., & Corley, K. (2012). Part 7: What’s different about qualitative research? AMJ, 55(3), 509–513 (Week 17, Tuesday).",
+          "Foundational Methodological Sources Cited: Becker, T. E. (2005). Potential problems in the statistical control of variables in organizational research. Organizational Research Methods, 8(3), 274–289; Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y., & Podsakoff, N. P. (2003). Common method biases in behavioral research. Journal of Applied Psychology, 88(5), 879–903; Block, J. (1995). A contrarian view of the five-factor approach to personality description. Psychological Bulletin, 117(2), 187–215; and Suddaby, R. (2010). Construct clarity in theories of management and organization. Academy of Management Review, 35(3), 346–358.",
+          "Worked Exemplars Praised by Bono & McNamara: Nyberg, A. J., Fulmer, I. S., Gerhart, B., & Carpenter, M. A. (2010). Agency theory revisited: CEO return and shareholder interest alignment. AMJ, 53(5), 1029–1049 (panel fixed effects); Devers, C. E., Wiseman, R. M., & Holmes, R. M. (2007). The effects of endowment and loss aversion in managerial stock option valuation. AMJ, 50(1), 191–208 (experience-matched sample); and Grant, A. M., & Berry, J. W. (2011). The necessity of others is the mother of invention. AMJ, 54(1), 73–96 (field + lab multi-study design).",
+          "Series 1 Navigation: Previous — B04 · The Theory Lab · Week 4, Saturday: Weick (1989), Theory construction as disciplined imagination. Next — B05 · The Theory Lab · Week 5, Saturday: Alvesson & Sandberg (2011), Generating research questions through problematization. Then — A06 · The Editor’s Desk · Week 6, Tuesday: Sparrowe & Mayer (2011) on grounding hypotheses. Carousel Deck: W5 Tuesday · The Editor’s Desk 05 (9 portrait cards)."
+        ]
+      }
+    ],
+    examples: [
+      {
+        type: "Documented",
+        label: "The Same 100 Undergraduates: Poor Fit vs. Good Fit",
+        text: "Bono and McNamara (2011) contrast two uses of an undergraduate sample: asking students with little work experience to make executive hiring decisions is a disqualifying mismatch, whereas asking those same students in a scenario experiment to choose which manager they prefer to work for matches their lived experience cleanly."
+      },
+      {
+        type: "Illustrative",
+        label: "The Thirty-Second Verb Test on a Cross-Sectional Proposal",
+        text: "If a proposal asks ‘How does founder social capital increase venture survival?’ and collects data in a single survey wave, the verb ‘increase’ signals an implicit change claim that cross-sectional data cannot test—requiring either a multi-wave/multi-study design or reframing around cross-sectional variation."
+      },
+      {
+        type: "Contested",
+        label: "Quantitative Focus & Design Irreversibility Across Project Lifecycles",
+        text: "While Bono and McNamara’s three failure families capture common quantitative rejection triggers at AMJ, they omit qualitative inductive design (covered in Part 7 by Bansal & Corley, 2012), and designs that cannot be fixed within one journal review round can still be salvaged across a multi-year program as pilots or Wave 1 baselines."
+      }
+    ],
+    limitations:
+      "Bono and McNamara (2011) catalogue quantitative rejection patterns observed during one editorial term at AMJ rather than offering a universal philosophy of research design. Qualitative and interpretive designs fall outside its scope (addressed later in Part 7 of the series), and while core design flaws cannot be repaired during a single journal revision cycle, rejected cross-sectional datasets can often serve as pilot studies or baseline waves in multi-study programs."
+  },
 ];
