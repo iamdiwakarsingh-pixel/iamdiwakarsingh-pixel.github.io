@@ -1240,4 +1240,155 @@ export const EDITIONS: EditionContent[] = [
     limitations:
       "Bono and McNamara (2011) catalogue quantitative rejection patterns observed during one editorial term at AMJ rather than offering a universal philosophy of research design. Qualitative and interpretive designs fall outside its scope (addressed later in Part 7 of the series), and while core design flaws cannot be repaired during a single journal revision cycle, rejected cross-sectional datasets can often serve as pilot studies or baseline waves in multi-study programs."
   },
+    {
+    slug: "w5-saturday",
+    wk: 5,
+    day: "Saturday",
+    seriesLabel: "The Theory Lab",
+    title: "Generating Research Questions Through Problematization",
+    paperShort: "Mats Alvesson & Jörgen Sandberg (2011) • Academy of Management Review • Research Note B05",
+    apaCitation:
+      "Alvesson, M., & Sandberg, J. (2011). Generating research questions through problematization. Academy of Management Review, 36(2), 247–271. https://doi.org/10.5465/amr.2009.0188",
+    pdfPath: "/theory-lab/W5_Saturday_TL.pdf",
+    coreTakeaway:
+      "Gap-spotting accepts the very assumptions that define a field’s boundaries, making it self-limiting by design. Problematization turns ‘common-sense truths’ into testable assumptions across five levels—without sliding into prepackaged critique—and builds an alternative assumption ground that sits between obvious and absurd.",
+    sections: [
+      {
+        heading: "1 · Start Here",
+        body: [
+          "Four weeks of this series have told you that filling a gap is not a reason. Jay Barney called it ‘one unacceptable reason.’ An AMJ reviewer wrote ‘not all gaps need to be filled.’ Grant and Pollock urged authors to problematize rather than poke. Murray Davis argued that influence turns on overturning an assumption an audience holds. All of them tell you what not to do—none tells you how to do the alternative.",
+          "***Generating Research Questions Through Problematization*** does. Alvesson and Sandberg open by placing two familiar facts side by side and exposing their contradiction: the field agrees, after Davis (1971), that great theories challenge assumptions—yet the field almost never generates research questions that way.",
+          "Instead, ‘established ways of generating research questions rarely express more ambitious and systematic attempts to challenge the assumptions underlying existing theories. Instead, they mainly try to identify or create gaps in existing literature that need to be filled.’ The sentence this paper is remembered for captures the cost: ‘Gap-spotting tends to underproblematize existing literature and, thus, reinforces rather than challenges already influential theories.’",
+          "Learning Outcomes: After reading this note, you should be able to (1) name the three varieties of gap-spotting and identify which one your current project uses, (2) explain why a gap is visible only to someone who has accepted the assumptions defining its edges, (3) locate any assumption at one of five levels and say who holds it, (4) run the six principles on a single exemplar paper rather than an entire literature, and (5) explain why deeper assumptions are not automatically better targets."
+        ]
+      },
+      {
+        heading: "2 · The Original Scholarship & How to Read It",
+        body: [
+          "Publication Details: ***Academy of Management Review***, Vol. 36, Issue 2 (April 2011), pp. 247–271. DOI: 10.5465/amr.2009.0188. Length: Twenty-four pages. Type: Peer-reviewed theoretical and methodological article (not an editorial).",
+          "Why It Pairs With This Week’s Tuesday: Bono and McNamara (2011) show how to align research design with a research question. Alvesson and Sandberg address the logically prior step—how to construct the research question itself before design begins.",
+          "How to Read It: Twenty-four pages, best read non-linearly on a first pass. Read the first four pages for the diagnosis, jump directly to the typology of five assumptions roughly a third of the way in (one of the most reusable pages in the entire series), then read the six principles. Save the extended worked example on ***Dutton, Dukerich, and Harquail (1994)*** for a second reading."
+        ]
+      },
+      {
+        heading: "3 · Detailed Explanation: Why Gap-Spotting Dominates, Five Assumption Levels & Six Principles",
+        body: [
+          "The Diagnosis (With Evidence Attached): That management research relies overwhelmingly on gap-spotting is documented, not anecdotal. Locke and Golden-Biddle (1997) examined 82 qualitative articles in ***Administrative Science Quarterly*** and ***Academy of Management Journal*** (1976–1996): all but 8 constructed their contribution by arguing the literature was incomplete or overlooked a perspective. Sandberg and Alvesson’s own review of 52 articles (2003–2005) across ***ASQ***, ***Journal of Management Studies***, ***Organization***, and ***Organization Studies*** found that every single study generated its research question by identifying or constructing a gap.",
+          "Three Varieties of Gap-Spotting: Gap-spotting is rarely effortless—it often requires creative literature arrangement (such as synthesized coherence, citing previously unconnected streams together). Its three forms—confusion spotting (resolving competing explanations), neglect spotting (scanning for overlooked areas), and application spotting (extending an existing theory to a new setting)—all leave underlying assumptions untouched.",
+          "Why the Objection Is Architectural: A gap exists only relative to a literature’s boundaries. To spot a gap, you must already accept the assumptions that placed those edges there. If you reject those assumptions, what you see is not a gap—it is a disagreement. Gap-spotting can extend a conversation; by construction, it cannot question one.",
+          "Why Everyone Does It Anyway (Three Sociological Forces): (1) System incentives—Linda Johanson, managing editor of ***ASQ*** for 26 years after reading over 19,000 reviews, advised authors that without a convincing gap argument they will struggle to show a contribution; (2) Career politics—questioning assumptions challenges senior scholars, reviewers, and editors who built their careers on them; and (3) Rhetorical packaging—authors often do bolder work and dress it in incremental gap-spotting prose to survive peer review (Starbuck, 2006).",
+          "Steering Between Two Extremes: Alvesson and Sandberg guard the far boundary just as carefully. Radical traditions (certain strands of postmodernism, critical theory, or feminism) tend to overproblematize—aiming at ‘negative knowledge’ or importing ‘ready-made’ critiques from master thinkers (such as Foucault or Baudrillard) while leaving the critic’s own assumptions untouched. Problematization sits deliberately in the middle: constructive, targeted, and self-reflective.",
+          "The Six Iterative Principles (Not a Mechanical Recipe): (1) Identify a domain of literature—deliberately narrow, focusing on one path-defining exemplar or authoritative review rather than exhaustive coverage; (2) Identify and articulate underlying assumptions—transforming ‘common-sense truths’ into explicit choices; (3) Evaluate the articulated assumptions for theoretical potential, timing, and triviality; (4) Develop an alternative assumption ground—not a mere negation or the nearest opposing paradigm; (5) Consider the assumption in relation to its audience—mapping research politics and emotional receptivity; and (6) Evaluate the alternative assumption ground using Davis’s (1971) ‘obvious–interesting–absurd’ band, rhetorical politeness, and feedback from target readers.",
+          "The Worked Example (***Dutton, Dukerich, & Harquail, 1994***): Alvesson and Sandberg demonstrate that a single landmark study is enough to run the method. Unpacking two sentences of organizational-identification theory, they expose hidden assumptions: that organizations are club-like entities with stable, distinctive, enduring attributes; that individuals similarly possess stable attributes; and a dualist ontology separating person from world. Even subsequent critiques (Pratt; Gioia et al.) largely preserved the assumption that identity ‘can and should be managed.’ Their alternative reframes organizations as shifting terrains of sentiments and contexts rather than static attribute containers—candidly noting there are no guarantees the new questions will outperform gap-spotting, only that they open genuinely new terrain."
+        ],
+        figure: {
+          caption: "Figure 1 · Alvesson & Sandberg’s Six-Principle Iterative Problematization Loop",
+          nodes: [
+            {
+              tag: "Principles 1–2 • Uncover",
+              title: "Select Exemplar & Surface Assumptions",
+              detail: "Choose a narrow, influential domain (often 1–3 key texts) and reclassify taken-for-granted ‘facts’ into explicit assumptions."
+            },
+            {
+              tag: "Principles 3–4 • Reconstruct",
+              title: "Evaluate Potential & Build Alternative",
+              detail: "Test whether challenging the assumption unlocks new research; craft a substantive alternative ground—not a simple negation."
+            },
+            {
+              tag: "Principles 5–6 • Calibrate",
+              title: "Map Audience & Test ‘Interestingness’",
+              detail: "Assess research politics and emotional receptivity; calibrate the alternative inside Davis’s band between ‘obvious’ and ‘absurd.’"
+            }
+          ]
+        },
+        table: {
+          headers: ["Assumption Level (Shallow → Deep)", "What It Represents", "Paper’s Illustration & Depth Trade-Off"],
+          rows: [
+            ["1. In-house", "Unquestioned beliefs shared within a specific school of thought", "Trait leadership theories assuming leadership resides in individual attributes (high depth, lower defensiveness)"],
+            ["2. Root metaphor", "The overarching image through which an object is framed", "Organizations as unitary ‘cultures’ vs. fragmented, ambiguous terrains (strong leverage for reframing)"],
+            ["3. Paradigm", "Ontological, epistemological, and methodological commitments", "Dualist ontology separating worker attributes from work activities vs. interpretive lived experience"],
+            ["4. Ideology", "Political, moral, or gender-related commitments", "Asking ‘Why don’t workers work harder?’ instead of ‘Why do people work as hard as they do?’ (Burawoy)"],
+            ["5. Field", "Premises shared across rival schools or whole disciplines", "Rational decision-making challenged by Simon’s bounded rationality (hardest to spot, highest risk of superficiality)"]
+          ]
+        }
+      },
+      {
+        heading: "4 · Key Concepts",
+        body: [
+          "Gap-spotting: Identifying or constructing gaps in prior research through confusion spotting (competing explanations), neglect spotting (overlooked topics), or application spotting (new contexts)—leaving underlying assumptions intact.",
+          "Underproblematization vs. overproblematization: The two failure modes framing the paper—gap-spotting reinforces existing assumptions uncritically, while prepackaged radical critique attacks everything without examining its own premises.",
+          "Problematization: A dialectical method for identifying and challenging assumptions inside a domain of literature and constructing an alternative assumption ground to generate novel research questions.",
+          "The five types of assumption: In-house, root metaphor, paradigm, ideology, and field—ordered by depth and breadth of consensus; deeper challenges carry higher risk of superficiality and reviewer defensiveness.",
+          "Field assumption: Premises shared across seemingly opposed theoretical camps—spotted by asking what rival debaters must both accept to argue at all.",
+          "Alternative assumption ground: A constructive replacement for challenged premises, distinct from mere negation or swapping in the nearest rival paradigm.",
+          "The obvious–absurd band: Davis’s (1971) reception test applied to problematization—accepting some audience assumptions while denying others so the claim registers as ‘interesting.’",
+          "The exemplar route: Applying problematization to one path-defining study (such as ***Dutton, Dukerich, & Harquail, 1994***) rather than attempting exhaustive literature coverage."
+        ]
+      },
+      {
+        heading: "5 · Theory Lab Interpretation: Truths Into Assumptions & The Editorial Contradiction",
+        body: [
+          "The Paper’s Most Important Line Is About Truths, Not Gaps: ‘A key issue here is to transform what are commonly seen as truths or facts into assumptions.’ That single sentence captures why problematization is harder perceptually than analytically. From inside a literature, an assumption looks identical to common sense. Seeing it requires a point of comparison—another discipline, another cultural setting, or a practitioner who finds a field’s core construct strange. Alvesson and Sandberg practiced exactly this: they exposed gap-spotting as a field assumption of management studies by borrowing from Murray Davis (1971), a sociologist outside the discipline.",
+          "The Contradiction Between Tuesday and Saturday: Place two quotes side by side. Jay Barney (***AMR***, Week 4): ‘One unacceptable reason why a theoretical issue is important is simply that it has not been addressed previously.’ Linda Johanson (***ASQ*** managing editor for 26 years, quoted here): ‘If you can’t make a convincing argument that you are filling an important gap in the literature, you will have a hard time establishing that you have a contribution.’ Both are reporting accurately—one describes what counts as a theoretical reason, the other what the review process has been trained to recognize as a claim.",
+          "Deeper Is Not Automatically Better: Challenging a field-level assumption sounds heroic, yet Alvesson and Sandberg warn explicitly that broad challenges often turn shallow. An insightful, deeply argued challenge to an in-house or root-metaphor assumption typically generates stronger theory—and faces less defensive reviewer resistance—than a sweeping attack on a whole paradigm.",
+          "Note on Source Scope: In keeping with the principle that this method is not a view from nowhere, Alvesson and Sandberg acknowledge that every problematizer stands inside some metatheoretical position; the goal is unpacking enough of one’s own assumptions to create contrast, never pretending to be blank."
+        ],
+        table: {
+          headers: ["Gap-Spotting Variety", "Core Research Move", "What Remains Untouched"],
+          rows: [
+            ["Confusion Spotting", "Identifies competing or contradictory explanations and seeks to resolve them", "Shared premises that define the variables in dispute"],
+            ["Neglect Spotting", "Scans literature for overlooked areas, populations, or under-researched links", "Theoretical assumptions defining what counts as worth studying"],
+            ["Application Spotting", "Applies an established theory or lens to a new empirical setting or context", "Core causal logic and ontology of the imported theory"]
+          ]
+        }
+      },
+      {
+        heading: "6 · Apply the Learning: Running the Six Principles on One Paper",
+        body: [
+          "The Exemplar Exercise (One Paper, One Afternoon): Select one path-defining article in your subfield—not fifty papers. Print its core definitions and central conceptual claims. For each claim, run three quick steps: (1) rewrite a ‘fact’ sentence as an ‘assumption’ (‘This study assumes that…’); (2) classify that assumption at one of the five levels (in-house, root metaphor, paradigm, ideology, or field); and (3) draft an alternative assumption ground that keeps part of the original while overturning one load-bearing premise.",
+          "Audience Calibration Check: Before locking in your alternative, test it verbally on two colleagues inside the target community. Notice whether they react with ‘that’s obvious’ (too close), ‘that’s absurd’ (too distant), or ‘wait—say more about that’ (inside Davis’s interesting band)."
+        ],
+        table: {
+          headers: ["Diagnostic Check", "Question to Ask Your Current Draft"],
+          rows: [
+            ["1. Gap-Spotting Type", "Am I spotting confusion, neglect, or a new application—and calling it a contribution?"],
+            ["2. Hidden Boundary", "Which unstated assumption makes this ‘gap’ appear in the first place?"],
+            ["3. Assumption Level", "Is my target in-house, root metaphor, paradigm, ideology, or field?"],
+            ["4. Depth vs. Breadth", "Am I tackling a narrower level deeply, or sweeping across a field shallowly?"],
+            ["5. Substantive Alternative", "Have I built a constructive replacement rather than a mere negation?"],
+            ["6. Politeness & Politics", "Have I acknowledged prior work respectfully while testing audience receptivity?"]
+          ]
+        }
+      },
+      {
+        heading: "7 · Further Reading & Series Continuation",
+        body: [
+          "Primary Empirical Sources Cited: Locke, K., & Golden-Biddle, K. (1997). Constructing opportunities for contribution: Structuring intertextual coherence and ‘problematizing’ in organizational studies. ***Academy of Management Journal***, 40(5), 1023–1062; and Sandberg, J., & Alvesson, M. (2011). Ways of constructing research questions: Gap-spotting or problematization? ***Organization***, 18(1), 23–44.",
+          "The Worked Exemplar Analyzed: Dutton, J. E., Dukerich, J. M., & Harquail, C. V. (1994). Organizational images and member identification. ***Administrative Science Quarterly***, 39(2), 239–263.",
+          "Series 1 Connections: Davis, M. S. (1971). ***That’s interesting!*** (Week 1, Saturday); Barney, J. B. (2018). ***Positioning a theory paper for publication*** (Week 4, Tuesday); and Weick, K. E. (1989). ***Theory construction as disciplined imagination*** (Week 4, Saturday).",
+          "Series 1 Navigation: Previous — A05 · The Editor’s Desk · Week 5, Tuesday: Bono & McNamara (2011), ***Publishing in AMJ, Part 2: Research Design***. Next — A06 · The Editor’s Desk · Week 6, Tuesday: Sparrowe & Mayer (2011), ***Publishing in AMJ, Part 4: Grounding Hypotheses***. Carousel Deck: W5 Saturday · The Theory Lab 05 (9 portrait cards)."
+        ]
+      }
+    ],
+    examples: [
+      {
+        type: "Documented",
+        label: "82 Qualitative Papers & 52 Journal Articles: Gap-Spotting Dominance",
+        text: "Locke and Golden-Biddle (1997) found 74 of 82 qualitative articles in ***ASQ*** and ***AMJ*** built contributions by claiming incompleteness rather than questioning premises; Sandberg and Alvesson’s review of 52 articles across four leading journals found 100% constructed research questions through gap-spotting."
+      },
+      {
+        type: "Illustrative",
+        label: "Transforming ‘Truths’ Into Assumptions via an Outsider’s Lens",
+        text: "Inside rationalistic leadership research, ‘leaders possess measurable traits that drive follower performance’ reads like an empirical fact. Reclassifying it as an in-house assumption opens alternative questions about relational co-construction, social context, or followership."
+      },
+      {
+        type: "Contested",
+        label: "Risk of Overproblematization & Rhetorical Gap Packaging",
+        text: "Alvesson and Sandberg caution against perpetual problematization that yields ‘negative knowledge’ without constructive results, and note the field’s tension: bold, assumption-challenging papers are often repackaged in incremental gap-spotting language purely to survive conservative peer review."
+      }
+    ],
+    limitations:
+      "Alvesson and Sandberg (2011) position problematization as a complement to—not a total replacement for—gap-spotting, warning that perpetual overproblematization leads to intellectual fatigue and thin positive findings. Challenging deeper paradigm or field assumptions carries higher risks of superficial treatment and reviewer defensiveness, and because problematization relies on a creative act of comparison, it cannot be reduced to a mechanical checklist."
+  },
+
 ];
